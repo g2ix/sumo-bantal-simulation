@@ -1,0 +1,1522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-10 13:52:43.283349 by Eclipse SUMO osmWebWizard.py v1_26_0+0000-fa7df22d7f1
+<configuration>
+    <net-file value="C:\Users\gsaba\OneDrive\Desktop\sumo-bantal-simulation\2026-03-10-13-52-22\osm.net.xml.gz"/>
+    <output-trip-file value="C:\Users\gsaba\OneDrive\Desktop\sumo-bantal-simulation\2026-03-10-13-52-22\osm.bicycle.trips.xml"/>
+    <route-file value="C:\Users\gsaba\OneDrive\Desktop\sumo-bantal-simulation\2026-03-10-13-52-22\osm.bicycle.rou.xml"/>
+    <prefix value="bike"/>
+    <trip-attributes value="departLane=&quot;best&quot;"/>
+    <fringe-start-attributes value="departSpeed=&quot;max&quot;"/>
+    <vehicle-class value="bicycle"/>
+    <fringe-factor value="2"/>
+    <edge-permission value="bicycle"/>
+    <via-edge-types value="highway.motorway,highway.motorway_link,highway.trunk_link,highway.primary_link,highway.secondary_link,highway.tertiary_link"/>
+    <max-distance value="8000.0"/>
+    <remove-loops value="True"/>
+    <insertion-density value="6.0"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="bike_bicycle" vClass="bicycle"/>
+    <trip id="bike0" depart="0.00" from="1472066136#16" to="-132061711#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1" depart="2.40" from="-620660882#0" to="-625321307#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike2" depart="4.80" from="459923310#1" to="459923310#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike3" depart="7.21" from="901549956" to="-1472049211#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike4" depart="9.61" from="-93324075#1" to="-132310513#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike5" depart="12.01" from="-38192173#0" to="1459878886#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike6" depart="14.41" from="-1268301088#0" to="-620642402#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike7" depart="16.81" from="162342901" to="1471798945" departLane="best" type="bike_bicycle"/>
+    <trip id="bike8" depart="19.21" from="-38607201" to="296905755#11" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike9" depart="21.62" from="626681960" to="-102243388#7" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike10" depart="24.02" from="626677744" to="614353463#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike11" depart="26.42" from="-668413486" to="-363679482#28" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike12" depart="28.82" from="-1463723513" to="-1472758370" departLane="best" type="bike_bicycle"/>
+    <trip id="bike13" depart="31.22" from="668622364#0" to="299232180" departLane="best" type="bike_bicycle"/>
+    <trip id="bike14" depart="33.62" from="626679906#1" to="620995884" departLane="best" type="bike_bicycle"/>
+    <trip id="bike15" depart="36.03" from="-98260283" to="97366685#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike16" depart="38.43" from="-894888262" to="1472049211#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike17" depart="40.83" from="626932713#1" to="34233965#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike18" depart="43.23" from="676719196" to="220091424" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike19" depart="45.63" from="34617505#1" to="-138533730#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike20" depart="48.03" from="-39819194#17" to="-676719199" departLane="best" type="bike_bicycle"/>
+    <trip id="bike21" depart="50.44" from="-1421942527" to="-626669758#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike22" depart="52.84" from="-1464281882" to="-668622364#20" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike23" depart="55.24" from="1472049211#6" to="-94328778#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike24" depart="57.64" from="-865555395#1" to="-620756120#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike25" depart="60.04" from="-620642398#6" to="95910730" departLane="best" type="bike_bicycle"/>
+    <trip id="bike26" depart="62.44" from="1474249821" to="34130899#24" departLane="best" type="bike_bicycle"/>
+    <trip id="bike27" depart="64.85" from="-299232170#10" to="620919097#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike28" depart="67.25" from="-296905755#20" to="-95910761#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike29" depart="69.65" from="97366758" to="34617484#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike30" depart="72.05" from="1268301085#1" to="52023726" departLane="best" type="bike_bicycle"/>
+    <trip id="bike31" depart="74.45" from="668393948" to="627828388#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike32" depart="76.86" from="-39819194#23" to="-1324296415#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike33" depart="79.26" from="-626709360" to="-628444933" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike34" depart="81.66" from="-363679482#12" to="95910745#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike35" depart="84.06" from="81459448#6" to="-901441626" departLane="best" type="bike_bicycle"/>
+    <trip id="bike36" depart="86.46" from="240270212#1" to="-97366608#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike37" depart="88.86" from="93324068#1" to="132061780#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike38" depart="91.27" from="1279660505" to="-627966747#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike39" depart="93.67" from="1368997282#1" to="93686349" departLane="best" type="bike_bicycle"/>
+    <trip id="bike40" depart="96.07" from="-925096397#3" to="-620928648#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike41" depart="98.47" from="-1463699794" to="-138533736#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike42" depart="100.87" from="-1469839025" to="34283987" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike43" depart="103.27" from="625323518#1" to="1171998031" departLane="best" type="bike_bicycle"/>
+    <trip id="bike44" depart="105.68" from="-138533735#0" to="-959684093#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike45" depart="108.08" from="98260282#0" to="1469831222" departLane="best" type="bike_bicycle"/>
+    <trip id="bike46" depart="110.48" from="97366491#2" to="93289841#10" departLane="best" type="bike_bicycle"/>
+    <trip id="bike47" depart="112.88" from="-1207350252#1" to="620756120#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike48" depart="115.28" from="34131205#1" to="1471144316#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike49" depart="117.68" from="-1469848696#1" to="124148750#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike50" depart="120.09" from="-93827117" to="97366491#6" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike51" depart="122.49" from="81459448#4" to="-628036345" departLane="best" type="bike_bicycle"/>
+    <trip id="bike52" depart="124.89" from="-97366497" to="-496293965#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike53" depart="127.29" from="93289847#1" to="93324076#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike54" depart="129.69" from="-625323529" to="34617482#7" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike55" depart="132.09" from="1459352158" to="-363679482#16" departLane="best" type="bike_bicycle"/>
+    <trip id="bike56" depart="134.50" from="620642401#4" to="1471144318" departLane="best" type="bike_bicycle"/>
+    <trip id="bike57" depart="136.90" from="620772396#1" to="1469833785" departLane="best" type="bike_bicycle"/>
+    <trip id="bike58" depart="139.30" from="-102243388#11" to="-93289836#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike59" depart="141.70" from="894797646" to="896918472" departLane="best" type="bike_bicycle"/>
+    <trip id="bike60" depart="144.10" from="-626673222#0" to="-1443972622#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike61" depart="146.50" from="818285062#0" to="95910761#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike62" depart="148.91" from="-1459878886#1" to="138533735#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike63" depart="151.31" from="-138533751" to="626785533#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike64" depart="153.71" from="620660303#0" to="-34130992#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike65" depart="156.11" from="-94328803#1" to="1472049211#13" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike66" depart="158.51" from="-93324077" to="-620756153" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike67" depart="160.92" from="-98409709" to="620995884" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike68" depart="163.32" from="-34617468#0" to="-901091256#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike69" depart="165.72" from="98260273#4" to="363679482#33" departLane="best" type="bike_bicycle"/>
+    <trip id="bike70" depart="168.12" from="-93415269" to="1464255996#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike71" depart="170.52" from="-1471738415" to="-625322276#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike72" depart="172.92" from="-39819194#28" to="-620995884" departLane="best" type="bike_bicycle"/>
+    <trip id="bike73" depart="175.33" from="-138533756#0" to="34283999#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike74" depart="177.73" from="-39819194#22" to="93827116" departLane="best" type="bike_bicycle"/>
+    <trip id="bike75" depart="180.13" from="676719190#0" to="-1469843851" departLane="best" type="bike_bicycle"/>
+    <trip id="bike76" depart="182.53" from="-459927076#1" to="39819194#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike77" depart="184.93" from="-363679482#26" to="-34233968" departLane="best" type="bike_bicycle"/>
+    <trip id="bike78" depart="187.33" from="93686344" to="1472760784" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike79" depart="189.74" from="-94328797#1" to="668413492#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike80" depart="192.14" from="626679907" to="-614353468#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike81" depart="194.54" from="-1464255996#1" to="123170657" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike82" depart="196.94" from="-93324077" to="1356842492#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike83" depart="199.34" from="39819194#3" to="459923296" departLane="best" type="bike_bicycle"/>
+    <trip id="bike84" depart="201.74" from="97366664#0" to="-1474249820" departLane="best" type="bike_bicycle"/>
+    <trip id="bike85" depart="204.15" from="-926093060" to="-93324116#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike86" depart="206.55" from="676719196" to="-626714789#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike87" depart="208.95" from="-34283003#2" to="1312775657#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike88" depart="211.35" from="-93324075#1" to="-668622364#22" departLane="best" type="bike_bicycle"/>
+    <trip id="bike89" depart="213.75" from="-590020661#1" to="94328789#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike90" depart="216.15" from="-93686337#1" to="93289841#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike91" depart="218.56" from="123170650#0" to="-1388246582" departLane="best" type="bike_bicycle"/>
+    <trip id="bike92" depart="220.96" from="998911485" to="901108500" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike93" depart="223.36" from="959684432" to="94328797#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike94" depart="225.76" from="668622364#14" to="-39819194#17" departLane="best" type="bike_bicycle"/>
+    <trip id="bike95" depart="228.16" from="-95910737#2" to="-620756192#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike96" depart="230.57" from="-926087027#1" to="-1459352158" departLane="best" type="bike_bicycle"/>
+    <trip id="bike97" depart="232.97" from="-894892932#0" to="97366999" departLane="best" type="bike_bicycle"/>
+    <trip id="bike98" depart="235.37" from="-616819258#1" to="668413490#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike99" depart="237.77" from="-94328495#2" to="1172018198" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike100" depart="240.17" from="-250700033#1" to="-677202893" departLane="best" type="bike_bicycle"/>
+    <trip id="bike101" depart="242.57" from="959684093#2" to="237888799" departLane="best" type="bike_bicycle"/>
+    <trip id="bike102" depart="244.98" from="102243388#12" to="626669759#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike103" depart="247.38" from="-1379560693#12" to="250700042#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike104" depart="249.78" from="-97366506#4" to="93289821#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike105" depart="252.18" from="-256669022#2" to="97366516#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike106" depart="254.58" from="-1421942527" to="-584071031" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike107" depart="256.98" from="138533726#0" to="459923308#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike108" depart="259.39" from="-459923308#3" to="-299232172#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike109" depart="261.79" from="901127128" to="-626709356#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike110" depart="264.19" from="138533723#1" to="34233968" departLane="best" type="bike_bicycle"/>
+    <trip id="bike111" depart="266.59" from="-93324070#0" to="250700038#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike112" depart="268.99" from="-97366756#1" to="95910727#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike113" depart="271.39" from="-34617482#2" to="620660882#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike114" depart="273.80" from="-459927081#1" to="-97366625#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike115" depart="276.20" from="299232172#4" to="-81459448#14" departLane="best" type="bike_bicycle"/>
+    <trip id="bike116" depart="278.60" from="-626709367" to="626679911" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike117" depart="281.00" from="-138533762" to="132061724#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike118" depart="283.40" from="98409707#5" to="98409707#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike119" depart="285.80" from="-1388246583" to="-620756186#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike120" depart="288.21" from="-818287421" to="-363679482#38" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike121" depart="290.61" from="627966747#0" to="614357151#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike122" depart="293.01" from="1463723513" to="98259939" departLane="best" type="bike_bicycle"/>
+    <trip id="bike123" depart="295.41" from="626710632#0" to="-81459448#12" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike124" depart="297.81" from="296905755#3" to="95910737#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike125" depart="300.21" from="-1469833408" to="1472049211#8" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike126" depart="302.62" from="-620660303#1" to="32834732" departLane="best" type="bike_bicycle"/>
+    <trip id="bike127" depart="305.02" from="1472049211#20" to="-628206868#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike128" depart="307.42" from="-95910743" to="93827116" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike129" depart="309.82" from="668413493" to="-1472066136#22" departLane="best" type="bike_bicycle"/>
+    <trip id="bike130" depart="312.22" from="-93324077" to="-668622364#15" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike131" depart="314.63" from="-102243388#21" to="626835616#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike132" depart="317.03" from="1472052221" to="-627828388#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike133" depart="319.43" from="52023586#0" to="1472049211#22" departLane="best" type="bike_bicycle"/>
+    <trip id="bike134" depart="321.83" from="-93324097" to="-123170658" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike135" depart="324.23" from="-1420670229" to="93415262#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike136" depart="326.63" from="93289823#1" to="1472046465" departLane="best" type="bike_bicycle"/>
+    <trip id="bike137" depart="329.04" from="628036345" to="240270213" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike138" depart="331.44" from="-220091423" to="-34130899#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike139" depart="333.84" from="-626673226" to="93819370" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike140" depart="336.24" from="626583967" to="93289841#10" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike141" depart="338.64" from="925096396" to="-620756123" departLane="best" type="bike_bicycle"/>
+    <trip id="bike142" depart="341.04" from="-584071031" to="-237888800" departLane="best" type="bike_bicycle"/>
+    <trip id="bike143" depart="343.45" from="620772815#5" to="93415264" departLane="best" type="bike_bicycle"/>
+    <trip id="bike144" depart="345.85" from="-93289821#2" to="34283004#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike145" depart="348.25" from="676726425" to="97366700" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike146" depart="350.65" from="626702992" to="93415260" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike147" depart="353.05" from="-124148753#2" to="625323516" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike148" depart="355.45" from="-626932723#1" to="95657778" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike149" depart="357.86" from="626673227" to="93289844#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike150" depart="360.26" from="625321305#3" to="-296905755#11" departLane="best" type="bike_bicycle"/>
+    <trip id="bike151" depart="362.66" from="726591291#1" to="93289837#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike152" depart="365.06" from="-39813240#0" to="894503585" departLane="best" type="bike_bicycle"/>
+    <trip id="bike153" depart="367.46" from="626576523" to="-625323520#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike154" depart="369.86" from="-124148751#2" to="-614357151#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike155" depart="372.27" from="-626835614" to="93289844#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike156" depart="374.67" from="959681946#0" to="-668622364#25" departLane="best" type="bike_bicycle"/>
+    <trip id="bike157" depart="377.07" from="1472066136#25" to="-97366685#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike158" depart="379.47" from="97366608#3" to="1471144315#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike159" depart="381.87" from="97366484#1" to="-496293964#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike160" depart="384.28" from="95910739#1" to="-628212175" departLane="best" type="bike_bicycle"/>
+    <trip id="bike161" depart="386.68" from="-1469837405" to="124148750#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike162" depart="389.08" from="39819194#28" to="-901167687#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike163" depart="391.48" from="1421942517" to="1463699792" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike164" depart="393.88" from="-894922344" to="209996710#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike165" depart="396.28" from="-614353466#2" to="620642398#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike166" depart="398.69" from="-102243388#15" to="94328796" departLane="best" type="bike_bicycle"/>
+    <trip id="bike167" depart="401.09" from="-98409707#7" to="620732000" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike168" depart="403.49" from="52023586#2" to="39819194#36" departLane="best" type="bike_bicycle"/>
+    <trip id="bike169" depart="405.89" from="-81459448#0" to="-1469839325" departLane="best" type="bike_bicycle"/>
+    <trip id="bike170" depart="408.29" from="296905755#7" to="-93289847#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike171" depart="410.69" from="-626702999#1" to="926093059" departLane="best" type="bike_bicycle"/>
+    <trip id="bike172" depart="413.10" from="38607199#4" to="-81459448#16" departLane="best" type="bike_bicycle"/>
+    <trip id="bike173" depart="415.50" from="-626679905" to="-98260276#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike174" depart="417.90" from="-926093060" to="-677202888#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike175" depart="420.30" from="-1472049211#2" to="1171990064" departLane="best" type="bike_bicycle"/>
+    <trip id="bike176" depart="422.70" from="93827111#0" to="459923313" departLane="best" type="bike_bicycle"/>
+    <trip id="bike177" depart="425.10" from="931254463" to="34233959#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike178" depart="427.51" from="-626579409#1" to="1472046474" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike179" depart="429.91" from="-102243388#10" to="-676719190#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike180" depart="432.31" from="-93324116#2" to="237993512" departLane="best" type="bike_bicycle"/>
+    <trip id="bike181" depart="434.71" from="240270208#1" to="1353305393" departLane="best" type="bike_bicycle"/>
+    <trip id="bike182" depart="437.11" from="-93686333" to="-620756192#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike183" depart="439.51" from="-94328797#3" to="93827103#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike184" depart="441.92" from="626579411" to="-39819194#32" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike185" depart="444.32" from="-1459352158" to="1463723516#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike186" depart="446.72" from="1472049211#13" to="-93324076#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike187" depart="449.12" from="626714789#1" to="626679906#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike188" depart="451.52" from="331954072#0" to="-625322276#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike189" depart="453.92" from="-34284000" to="-132061709" departLane="best" type="bike_bicycle"/>
+    <trip id="bike190" depart="456.33" from="-539763087#2" to="137631299" departLane="best" type="bike_bicycle"/>
+    <trip id="bike191" depart="458.73" from="-93289841#3" to="34283995#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike192" depart="461.13" from="-34283985#0" to="608876678" departLane="best" type="bike_bicycle"/>
+    <trip id="bike193" depart="463.53" from="-959681946#4" to="-626702999#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike194" depart="465.93" from="250700037" to="-102243388#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike195" depart="468.34" from="590020664" to="626835613#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike196" depart="470.74" from="-1469833408" to="1230770012" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike197" depart="473.14" from="-299232179" to="97366506#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike198" depart="475.54" from="-97366693#2" to="-138533756#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike199" depart="477.94" from="-556160349#1" to="926093060" departLane="best" type="bike_bicycle"/>
+    <trip id="bike200" depart="480.34" from="-94328500" to="676719197" departLane="best" type="bike_bicycle"/>
+    <trip id="bike201" depart="482.75" from="299232170#1" to="98259940" departLane="best" type="bike_bicycle"/>
+    <trip id="bike202" depart="485.15" from="138533726#1" to="959684093#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike203" depart="487.55" from="901441626" to="34130992#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike204" depart="489.95" from="626932719" to="1472046474" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike205" depart="492.35" from="916444534" to="626579410" departLane="best" type="bike_bicycle"/>
+    <trip id="bike206" depart="494.75" from="-94328802" to="-626932716#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike207" depart="497.16" from="-539806134" to="34617482#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike208" depart="499.56" from="620660303#0" to="1464263642" departLane="best" type="bike_bicycle"/>
+    <trip id="bike209" depart="501.96" from="1471144316#7" to="-668588592" departLane="best" type="bike_bicycle"/>
+    <trip id="bike210" depart="504.36" from="-1421675870#1" to="-672956944#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike211" depart="506.76" from="-620660302" to="-925096397#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike212" depart="509.16" from="-98409712#0" to="-34283993" departLane="best" type="bike_bicycle"/>
+    <trip id="bike213" depart="511.57" from="-39819194#32" to="590020669" departLane="best" type="bike_bicycle"/>
+    <trip id="bike214" depart="513.97" from="363679482#1" to="-1464263642" departLane="best" type="bike_bicycle"/>
+    <trip id="bike215" depart="516.37" from="-93289824" to="1471709296" departLane="best" type="bike_bicycle"/>
+    <trip id="bike216" depart="518.77" from="-93289841#9" to="-620756079" departLane="best" type="bike_bicycle"/>
+    <trip id="bike217" depart="521.17" from="-93324072" to="93827115" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike218" depart="523.57" from="1363725524" to="590327693" departLane="best" type="bike_bicycle"/>
+    <trip id="bike219" depart="525.98" from="672956932" to="626806692" departLane="best" type="bike_bicycle"/>
+    <trip id="bike220" depart="528.38" from="-894897602" to="-102243388#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike221" depart="530.78" from="-670406188#2" to="626681958" departLane="best" type="bike_bicycle"/>
+    <trip id="bike222" depart="533.18" from="668622364#7" to="97366491#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike223" depart="535.58" from="-93324068#2" to="626669758#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike224" depart="537.99" from="102243388#27" to="299232179" departLane="best" type="bike_bicycle"/>
+    <trip id="bike225" depart="540.39" from="-38607201" to="-620928648#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike226" depart="542.79" from="-93415265#0" to="-132061724#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike227" depart="545.19" from="-628036346" to="459927082" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike228" depart="547.59" from="-928287207#0" to="-39819194#11" departLane="best" type="bike_bicycle"/>
+    <trip id="bike229" depart="549.99" from="-94328778#2" to="-34130899#7" departLane="best" type="bike_bicycle"/>
+    <trip id="bike230" depart="552.40" from="1469848696#0" to="-132061716#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike231" depart="554.80" from="-901447207#0" to="1472078666" departLane="best" type="bike_bicycle"/>
+    <trip id="bike232" depart="557.20" from="-1472066136#7" to="1324296414#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike233" depart="559.60" from="-1356842495" to="-95910761#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike234" depart="562.00" from="-363679482#15" to="-93289840" departLane="best" type="bike_bicycle"/>
+    <trip id="bike235" depart="564.40" from="620642398#6" to="-95910761#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike236" depart="566.81" from="590020673#1" to="896918472" departLane="best" type="bike_bicycle"/>
+    <trip id="bike237" depart="569.21" from="-608876679#0" to="-1471712692" departLane="best" type="bike_bicycle"/>
+    <trip id="bike238" depart="571.61" from="998911486" to="-93686338#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike239" depart="574.01" from="209950114#2" to="626681962#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike240" depart="576.41" from="94328654" to="-620653049#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike241" depart="578.81" from="-1233733125" to="-363679482#14" departLane="best" type="bike_bicycle"/>
+    <trip id="bike242" depart="581.22" from="-1472049211#13" to="39819194#32" departLane="best" type="bike_bicycle"/>
+    <trip id="bike243" depart="583.62" from="1279660526#3" to="-620919097#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike244" depart="586.02" from="34617482#0" to="626806697" departLane="best" type="bike_bicycle"/>
+    <trip id="bike245" depart="588.42" from="-29840348#3" to="34130899#16" departLane="best" type="bike_bicycle"/>
+    <trip id="bike246" depart="590.82" from="540295052#0" to="-298466970#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike247" depart="593.22" from="626716327" to="97366585#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike248" depart="595.63" from="-1469833785" to="-132061713#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike249" depart="598.03" from="-626681957" to="459923313" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike250" depart="600.43" from="377239279" to="-1471144316#9" departLane="best" type="bike_bicycle"/>
+    <trip id="bike251" depart="602.83" from="34283982" to="34283986#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike252" depart="605.23" from="-1464489132" to="626932714" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike253" depart="607.63" from="668622364#20" to="299232170#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike254" depart="610.04" from="-1471738415" to="97366968" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike255" depart="612.44" from="-93324111#1" to="-94328803#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike256" depart="614.84" from="-97366516#1" to="-93415259#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike257" depart="617.24" from="-1469562665" to="97366516#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike258" depart="619.64" from="1472049211#5" to="894914362" departLane="best" type="bike_bicycle"/>
+    <trip id="bike259" depart="622.05" from="363679482#13" to="124148751#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike260" depart="624.45" from="459923308#0" to="97366597" departLane="best" type="bike_bicycle"/>
+    <trip id="bike261" depart="626.85" from="-620653049#2" to="728306042" departLane="best" type="bike_bicycle"/>
+    <trip id="bike262" depart="629.25" from="-98409707#7" to="138533726#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike263" depart="631.65" from="-93415263" to="620995885#5" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike264" depart="634.05" from="-620642402#0" to="931261388" departLane="best" type="bike_bicycle"/>
+    <trip id="bike265" depart="636.46" from="626932719" to="-1472049211#21" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike266" depart="638.86" from="894887078" to="-626702998" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike267" depart="641.26" from="-94328635" to="34130899#28" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike268" depart="643.66" from="-894892932#0" to="-132061724#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike269" depart="646.06" from="668622364#24" to="-539803286#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike270" depart="648.46" from="-363679482#17" to="672956932" departLane="best" type="bike_bicycle"/>
+    <trip id="bike271" depart="650.87" from="-668413486" to="93415259#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike272" depart="653.27" from="34617482#6" to="-668622364#13" departLane="best" type="bike_bicycle"/>
+    <trip id="bike273" depart="655.67" from="-1172018198" to="959681946#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike274" depart="658.07" from="-1459878886#1" to="620756093" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike275" depart="660.47" from="-95910743" to="626710632#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike276" depart="662.87" from="34283982" to="363679482#16" departLane="best" type="bike_bicycle"/>
+    <trip id="bike277" depart="665.28" from="-95910755" to="668622364#8" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike278" depart="667.68" from="-1463723515" to="-620995885#5" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike279" depart="670.08" from="34283986#1" to="-894898031" departLane="best" type="bike_bicycle"/>
+    <trip id="bike280" depart="672.48" from="1356842492#0" to="137631286" departLane="best" type="bike_bicycle"/>
+    <trip id="bike281" depart="674.88" from="539803287#0" to="-93289847#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike282" depart="677.28" from="34617495" to="-668393946" departLane="best" type="bike_bicycle"/>
+    <trip id="bike283" depart="679.69" from="-34283976#6" to="-299232172#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike284" depart="682.09" from="-98260282#1" to="626797294" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike285" depart="684.49" from="-34130992#1" to="-620772815#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike286" depart="686.89" from="-95910732#1" to="620756186#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike287" depart="689.29" from="97366510#1" to="1466129925" departLane="best" type="bike_bicycle"/>
+    <trip id="bike288" depart="691.70" from="-620756148" to="-207463555" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike289" depart="694.10" from="-34283984" to="-625323520#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike290" depart="696.50" from="-34130899#15" to="-124148753#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike291" depart="698.90" from="-98260278" to="-668588592" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike292" depart="701.30" from="97366498#1" to="1472049211#8" departLane="best" type="bike_bicycle"/>
+    <trip id="bike293" depart="703.70" from="34617478#0" to="-34130899#28" departLane="best" type="bike_bicycle"/>
+    <trip id="bike294" depart="706.11" from="676744018#1" to="138533749" departLane="best" type="bike_bicycle"/>
+    <trip id="bike295" depart="708.51" from="-34130899#8" to="-1420670213" departLane="best" type="bike_bicycle"/>
+    <trip id="bike296" depart="710.91" from="93827112#2" to="1379560693#14" departLane="best" type="bike_bicycle"/>
+    <trip id="bike297" depart="713.31" from="626797291" to="-97366693#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike298" depart="715.71" from="-1418259192" to="34283995#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike299" depart="718.11" from="-137631286" to="-34617505#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike300" depart="720.52" from="1279660524" to="-894808085" departLane="best" type="bike_bicycle"/>
+    <trip id="bike301" depart="722.92" from="98260266" to="-299232170#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike302" depart="725.32" from="620657369#1" to="34130899#12" departLane="best" type="bike_bicycle"/>
+    <trip id="bike303" depart="727.72" from="625322276#0" to="-625323517#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike304" depart="730.12" from="-97366756#0" to="1315889488" departLane="best" type="bike_bicycle"/>
+    <trip id="bike305" depart="732.52" from="-93686337#0" to="93289839#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike306" depart="734.93" from="1469565781" to="34130899#26" departLane="best" type="bike_bicycle"/>
+    <trip id="bike307" depart="737.33" from="496293963#3" to="95910764" departLane="best" type="bike_bicycle"/>
+    <trip id="bike308" depart="739.73" from="296905755#13" to="-363679482#34" departLane="best" type="bike_bicycle"/>
+    <trip id="bike309" depart="742.13" from="-299232170#8" to="-1471144316#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike310" depart="744.53" from="-102243388#19" to="1315888366" departLane="best" type="bike_bicycle"/>
+    <trip id="bike311" depart="746.93" from="1383670162" to="-676719204" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike312" depart="749.34" from="34617495" to="132061716#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike313" depart="751.74" from="34283003#0" to="94328792" departLane="best" type="bike_bicycle"/>
+    <trip id="bike314" depart="754.14" from="625321307#0" to="34283984" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike315" depart="756.54" from="296905755#17" to="95910725" departLane="best" type="bike_bicycle"/>
+    <trip id="bike316" depart="758.94" from="1473724155" to="94328495#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike317" depart="761.34" from="626835612#1" to="-1469848695" departLane="best" type="bike_bicycle"/>
+    <trip id="bike318" depart="763.75" from="-296905755#6" to="-894901562" departLane="best" type="bike_bicycle"/>
+    <trip id="bike319" depart="766.15" from="542712208" to="1472760773" departLane="best" type="bike_bicycle"/>
+    <trip id="bike320" depart="768.55" from="-620772815#6" to="-34130899#21" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike321" depart="770.95" from="34283976#0" to="614353468#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike322" depart="773.35" from="94328485" to="1421941358" departLane="best" type="bike_bicycle"/>
+    <trip id="bike323" depart="775.76" from="-959681946#2" to="-1471709294" departLane="best" type="bike_bicycle"/>
+    <trip id="bike324" depart="778.16" from="-132061716#5" to="123170659#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike325" depart="780.56" from="-626803605#2" to="-626717733" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike326" depart="782.96" from="-1463699794" to="97366523#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike327" depart="785.36" from="628212175" to="209950114#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike328" depart="787.76" from="94328778#0" to="998911484" departLane="best" type="bike_bicycle"/>
+    <trip id="bike329" depart="790.17" from="32744073" to="-644106340#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike330" depart="792.57" from="-132061718" to="626709356#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike331" depart="794.97" from="-94328793#0" to="363679482#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike332" depart="797.37" from="93324075#0" to="-539763087#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike333" depart="799.77" from="1369518074" to="34617478#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike334" depart="802.17" from="-95910760" to="-1472066136#17" departLane="best" type="bike_bicycle"/>
+    <trip id="bike335" depart="804.58" from="-668622364#27" to="-93324074#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike336" depart="806.98" from="299232170#5" to="93289836#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike337" depart="809.38" from="-626932712" to="590020663" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike338" depart="811.78" from="-620772815#5" to="95910756#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike339" depart="814.18" from="626703003" to="1472049211#17" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike340" depart="816.58" from="-94328495#0" to="-901441626" departLane="best" type="bike_bicycle"/>
+    <trip id="bike341" depart="818.99" from="-626806689" to="97366659#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike342" depart="821.39" from="97366755#0" to="38607201" departLane="best" type="bike_bicycle"/>
+    <trip id="bike343" depart="823.79" from="102243388#13" to="102243388#10" departLane="best" type="bike_bicycle"/>
+    <trip id="bike344" depart="826.19" from="-34233964#0" to="-94328591" departLane="best" type="bike_bicycle"/>
+    <trip id="bike345" depart="828.59" from="614353474" to="34283985#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike346" depart="830.99" from="-93415269" to="614353463#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike347" depart="833.40" from="-1471738415" to="97366685#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike348" depart="835.80" from="1459352158" to="-626679906#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike349" depart="838.20" from="-256669025" to="1472049211#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike350" depart="840.60" from="123170659#1" to="-1472066136#25" departLane="best" type="bike_bicycle"/>
+    <trip id="bike351" depart="843.00" from="97366961" to="94328528#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike352" depart="845.41" from="-94328568" to="-299232170#14" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike353" depart="847.81" from="627828388#0" to="1420673326" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike354" depart="850.21" from="38192173#1" to="1463692608" departLane="best" type="bike_bicycle"/>
+    <trip id="bike355" depart="852.61" from="-620660306#0" to="901091256#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike356" depart="855.01" from="97366603" to="-626702998" departLane="best" type="bike_bicycle"/>
+    <trip id="bike357" depart="857.41" from="123170653" to="-97366484#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike358" depart="859.82" from="93324116#1" to="1463198572" departLane="best" type="bike_bicycle"/>
+    <trip id="bike359" depart="862.22" from="-620660883" to="668622364#21" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike360" depart="864.62" from="-93289841#5" to="95910727#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike361" depart="867.02" from="-97366549" to="894865760" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike362" depart="869.42" from="-620756148" to="-81459448#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike363" depart="871.82" from="137631288" to="98409711" departLane="best" type="bike_bicycle"/>
+    <trip id="bike364" depart="874.23" from="-98409708" to="-93415271" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike365" depart="876.63" from="123170659#0" to="1471736597" departLane="best" type="bike_bicycle"/>
+    <trip id="bike366" depart="879.03" from="-94328495#2" to="-93289821#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike367" depart="881.43" from="-34233967#0" to="611585005" departLane="best" type="bike_bicycle"/>
+    <trip id="bike368" depart="883.83" from="132061716#0" to="-626669759#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike369" depart="886.23" from="620756176#0" to="-1380229372" departLane="best" type="bike_bicycle"/>
+    <trip id="bike370" depart="888.64" from="539763087#2" to="616598668" departLane="best" type="bike_bicycle"/>
+    <trip id="bike371" depart="891.04" from="626702993" to="-97366491#9" departLane="best" type="bike_bicycle"/>
+    <trip id="bike372" depart="893.44" from="296905755#4" to="894874480" departLane="best" type="bike_bicycle"/>
+    <trip id="bike373" depart="895.84" from="97366608#2" to="1388246582" departLane="best" type="bike_bicycle"/>
+    <trip id="bike374" depart="898.24" from="-132061711#1" to="1443972622#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike375" depart="900.64" from="1379560693#14" to="93324075#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike376" depart="903.05" from="-97366966" to="132061721#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike377" depart="905.45" from="39723718#3" to="-98260311" departLane="best" type="bike_bicycle"/>
+    <trip id="bike378" depart="907.85" from="240270209#0" to="-363679482#21" departLane="best" type="bike_bicycle"/>
+    <trip id="bike379" depart="910.25" from="-94328788#2" to="97366649" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike380" depart="912.65" from="162342901" to="931261388" departLane="best" type="bike_bicycle"/>
+    <trip id="bike381" depart="915.05" from="668622364#3" to="93289838" departLane="best" type="bike_bicycle"/>
+    <trip id="bike382" depart="917.46" from="-894894604" to="-902938523" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike383" depart="919.86" from="38607199#0" to="626716332" departLane="best" type="bike_bicycle"/>
+    <trip id="bike384" depart="922.26" from="728306043" to="-1368997282#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike385" depart="924.66" from="-138533748" to="34283999#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike386" depart="927.06" from="93324115#0" to="98409707#7" departLane="best" type="bike_bicycle"/>
+    <trip id="bike387" depart="929.47" from="539803287#3" to="124148743" departLane="best" type="bike_bicycle"/>
+    <trip id="bike388" depart="931.87" from="-1464262527" to="34284005" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike389" depart="934.27" from="34283995#3" to="93827112#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike390" depart="936.67" from="-621162527#1" to="-95910737#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike391" depart="939.07" from="-1472769316" to="1469844004" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike392" depart="941.47" from="1315888353" to="668622364#6" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike393" depart="943.88" from="-298737942" to="-1471706931" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike394" depart="946.28" from="677202888#0" to="34283002#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike395" depart="948.68" from="-496293965#0" to="94328528#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike396" depart="951.08" from="-1472758378" to="132310521#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike397" depart="953.48" from="-614353463#3" to="-626807502#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike398" depart="955.88" from="-1172004132" to="676744018#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike399" depart="958.29" from="926093061" to="459923314" departLane="best" type="bike_bicycle"/>
+    <trip id="bike400" depart="960.69" from="-668622364#18" to="263159110" departLane="best" type="bike_bicycle"/>
+    <trip id="bike401" depart="963.09" from="1472066136#13" to="1207350252#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike402" depart="965.49" from="-590020661#1" to="925096397#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike403" depart="967.89" from="-34284000" to="-97366491#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike404" depart="970.29" from="-95910731#1" to="-626677743" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike405" depart="972.70" from="132061716#0" to="209716141" departLane="best" type="bike_bicycle"/>
+    <trip id="bike406" depart="975.10" from="98259957" to="-676744020#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike407" depart="977.50" from="97366523#1" to="38607203#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike408" depart="979.90" from="-620660877" to="1472107796" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike409" depart="982.30" from="34233965#0" to="626654252" departLane="best" type="bike_bicycle"/>
+    <trip id="bike410" depart="984.70" from="-1353594703" to="34130899#12" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike411" depart="987.11" from="-959692369#2" to="93827112#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike412" depart="989.51" from="-620772396#0" to="676719187#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike413" depart="991.91" from="1421942521" to="-93686347" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike414" depart="994.31" from="1472049211#9" to="34283004#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike415" depart="996.71" from="34130899#27" to="620756120#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike416" depart="999.12" from="296905755#0" to="901167689#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike417" depart="1001.52" from="1471144319#1" to="93827112#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike418" depart="1003.92" from="1472107796" to="-895401150" departLane="best" type="bike_bicycle"/>
+    <trip id="bike419" depart="1006.32" from="419455562" to="-1472066136#12" departLane="best" type="bike_bicycle"/>
+    <trip id="bike420" depart="1008.72" from="-625323516" to="626669758#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike421" depart="1011.12" from="-299232179" to="-34233968" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike422" depart="1013.53" from="-98409709" to="97366680" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike423" depart="1015.93" from="-98259953" to="94328556#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike424" depart="1018.33" from="626932719" to="-626835616#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike425" depart="1020.73" from="626806694" to="138533723#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike426" depart="1023.13" from="626679906#0" to="626665183" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike427" depart="1025.53" from="95910739#2" to="-34284001#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike428" depart="1027.94" from="95910762#0" to="93289839#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike429" depart="1030.34" from="39813242#3" to="97366756#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike430" depart="1032.74" from="959681946#1" to="676744018#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike431" depart="1035.14" from="-81459448#14" to="668622364#25" departLane="best" type="bike_bicycle"/>
+    <trip id="bike432" depart="1037.54" from="-1231311367" to="1471144316#10" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike433" depart="1039.94" from="-94328495#0" to="424234989" departLane="best" type="bike_bicycle"/>
+    <trip id="bike434" depart="1042.35" from="32744073" to="250700042#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike435" depart="1044.75" from="626797292" to="95910739#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike436" depart="1047.15" from="-1469837405" to="-626669759#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike437" depart="1049.55" from="-124148754" to="93415264" departLane="best" type="bike_bicycle"/>
+    <trip id="bike438" depart="1051.95" from="1279660505" to="94328589" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike439" depart="1054.35" from="-39723718#1" to="-1464263640#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike440" depart="1056.76" from="626803607#1" to="94328499" departLane="best" type="bike_bicycle"/>
+    <trip id="bike441" depart="1059.16" from="-626654250" to="-98260276#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike442" depart="1061.56" from="-1472107795" to="95910761#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike443" depart="1063.96" from="-626663604" to="138533755#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike444" depart="1066.36" from="-1464262521" to="93415270" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike445" depart="1068.76" from="-1472066136#7" to="132061716#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike446" depart="1071.17" from="299232170#8" to="626579409#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike447" depart="1073.57" from="94328526#4" to="102243388#8" departLane="best" type="bike_bicycle"/>
+    <trip id="bike448" depart="1075.97" from="52023725" to="-363679482#21" departLane="best" type="bike_bicycle"/>
+    <trip id="bike449" depart="1078.37" from="-93289841#5" to="-1474249822#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike450" depart="1080.77" from="-95910745#1" to="-98260276#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike451" depart="1083.18" from="-894503584" to="1279660522" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike452" depart="1085.58" from="94328666" to="93289831#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike453" depart="1087.98" from="-1464263639" to="539763083#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike454" depart="1090.38" from="102243388#2" to="97366743" departLane="best" type="bike_bicycle"/>
+    <trip id="bike455" depart="1092.78" from="-676744013#1" to="-97366664#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike456" depart="1095.18" from="-34283003#0" to="-34130899#10" departLane="best" type="bike_bicycle"/>
+    <trip id="bike457" depart="1097.59" from="668622364#11" to="132061716#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike458" depart="1099.99" from="296905755#23" to="34617497" departLane="best" type="bike_bicycle"/>
+    <trip id="bike459" depart="1102.39" from="138533736#1" to="-1281393973" departLane="best" type="bike_bicycle"/>
+    <trip id="bike460" depart="1104.79" from="625321305#1" to="-626702996" departLane="best" type="bike_bicycle"/>
+    <trip id="bike461" depart="1107.19" from="-1472049211#11" to="1472078666" departLane="best" type="bike_bicycle"/>
+    <trip id="bike462" depart="1109.59" from="-138533749" to="626806690#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike463" depart="1112.00" from="-34617495" to="-620772815#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike464" depart="1114.40" from="676744021#0" to="-93289841#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike465" depart="1116.80" from="-207463555" to="93827099" departLane="best" type="bike_bicycle"/>
+    <trip id="bike466" depart="1119.20" from="-102243388#19" to="93289837#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike467" depart="1121.60" from="-1472760782" to="-34233961#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike468" depart="1124.00" from="-590020663" to="-459923309#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike469" depart="1126.41" from="296905755#17" to="-132061713#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike470" depart="1128.81" from="-123170650#0" to="668622364#21" departLane="best" type="bike_bicycle"/>
+    <trip id="bike471" depart="1131.21" from="-459927076#1" to="-93289831#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike472" depart="1133.61" from="-299232171" to="-1420673316" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike473" depart="1136.01" from="52023586#2" to="1468694398" departLane="best" type="bike_bicycle"/>
+    <trip id="bike474" depart="1138.41" from="539803286#1" to="1376387140" departLane="best" type="bike_bicycle"/>
+    <trip id="bike475" depart="1140.82" from="620760295" to="1463699796#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike476" depart="1143.22" from="-1469838308" to="1457062155#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike477" depart="1145.62" from="94328526#0" to="-1379560693#9" departLane="best" type="bike_bicycle"/>
+    <trip id="bike478" depart="1148.02" from="620928648#0" to="93324068#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike479" depart="1150.42" from="-97366743" to="132061724#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike480" depart="1152.83" from="95910745#0" to="-1463699796#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike481" depart="1155.23" from="34233967#0" to="138533748" departLane="best" type="bike_bicycle"/>
+    <trip id="bike482" depart="1157.63" from="93289841#2" to="-1471144316#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike483" depart="1160.03" from="-1423475929" to="34130899#21" departLane="best" type="bike_bicycle"/>
+    <trip id="bike484" depart="1162.43" from="-138533742" to="-668617435" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike485" depart="1164.83" from="1472049211#17" to="1472046476" departLane="best" type="bike_bicycle"/>
+    <trip id="bike486" depart="1167.24" from="-626806697" to="98260283" departLane="best" type="bike_bicycle"/>
+    <trip id="bike487" depart="1169.64" from="-98259953" to="132061716#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike488" depart="1172.04" from="1421941357" to="-1474249822#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike489" depart="1174.44" from="34617484#2" to="93289821#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike490" depart="1176.84" from="38607203#1" to="-620772396#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike491" depart="1179.24" from="-93827111#1" to="-626579409#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike492" depart="1181.65" from="-93289844#0" to="-1472074763" departLane="best" type="bike_bicycle"/>
+    <trip id="bike493" depart="1184.05" from="-93324095#4" to="39819194#12" departLane="best" type="bike_bicycle"/>
+    <trip id="bike494" depart="1186.45" from="-894839061" to="-363679482#15" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike495" depart="1188.85" from="93415259#0" to="-1468428910" departLane="best" type="bike_bicycle"/>
+    <trip id="bike496" depart="1191.25" from="626932725#0" to="-1472066136#25" departLane="best" type="bike_bicycle"/>
+    <trip id="bike497" depart="1193.65" from="-1464255996#0" to="625323523#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike498" depart="1196.06" from="626702996" to="1472066136#11" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike499" depart="1198.46" from="137631282" to="1472074760" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike500" depart="1200.86" from="-626932712" to="-34130899#12" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike501" depart="1203.26" from="590020661#0" to="93324072" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike502" depart="1205.66" from="38607203#1" to="97366633" departLane="best" type="bike_bicycle"/>
+    <trip id="bike503" depart="1208.06" from="138533756#4" to="-93686345#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike504" depart="1210.47" from="1326447013" to="-620756183#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike505" depart="1212.87" from="250700038#0" to="-625322275#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike506" depart="1215.27" from="-1469837405" to="925096397#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike507" depart="1217.67" from="-81459448#6" to="626803599" departLane="best" type="bike_bicycle"/>
+    <trip id="bike508" depart="1220.07" from="132061780#0" to="677202888#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike509" depart="1222.47" from="668413490#1" to="97366693#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike510" depart="1224.88" from="626714789#1" to="34131205#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike511" depart="1227.28" from="1472066136#6" to="-132061713#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike512" depart="1229.68" from="93415275#0" to="894926104" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike513" depart="1232.08" from="-620642401#1" to="-52023726" departLane="best" type="bike_bicycle"/>
+    <trip id="bike514" depart="1234.48" from="34617485#2" to="-896256833#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike515" depart="1236.89" from="-668393945" to="-102243388#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike516" depart="1239.29" from="676744021#0" to="1472107797" departLane="best" type="bike_bicycle"/>
+    <trip id="bike517" depart="1241.69" from="1472049211#17" to="-132310516" departLane="best" type="bike_bicycle"/>
+    <trip id="bike518" depart="1244.09" from="539803287#0" to="-620772396#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike519" depart="1246.49" from="-93324072" to="-93415259#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike520" depart="1248.89" from="-865555395#0" to="620756120#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike521" depart="1251.30" from="620756186#1" to="1472758377" departLane="best" type="bike_bicycle"/>
+    <trip id="bike522" depart="1253.70" from="-1459878886#0" to="-1420673316" departLane="best" type="bike_bicycle"/>
+    <trip id="bike523" depart="1256.10" from="-256669022#2" to="34233964#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike524" depart="1258.50" from="34130899#10" to="-668413488#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike525" depart="1260.90" from="296905755#20" to="138533735#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike526" depart="1263.30" from="-93686320#2" to="-668413491" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike527" depart="1265.71" from="614353468#1" to="-29840348#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike528" depart="1268.11" from="-93324116#2" to="-670406188#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike529" depart="1270.51" from="34130899#3" to="138533736#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike530" depart="1272.91" from="299232170#0" to="-138533725#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike531" depart="1275.31" from="-901560396" to="299232170#13" departLane="best" type="bike_bicycle"/>
+    <trip id="bike532" depart="1277.71" from="-1171990917" to="-81459448#7" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike533" depart="1280.12" from="-363679482#13" to="-34283986#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike534" depart="1282.52" from="-614353468#1" to="-93289841#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike535" depart="1284.92" from="-1171990917" to="626669758#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike536" depart="1287.32" from="-299232179" to="-95910762#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike537" depart="1289.72" from="627966745#1" to="676744021#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike538" depart="1292.12" from="-138533758" to="93289841#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike539" depart="1294.53" from="93324115#1" to="93289841#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike540" depart="1296.93" from="132310516" to="1485579707" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike541" depart="1299.33" from="363679482#20" to="102243388#27" departLane="best" type="bike_bicycle"/>
+    <trip id="bike542" depart="1301.73" from="-1471144316#3" to="-1281387196#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike543" depart="1304.13" from="-626806696" to="676719197" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike544" depart="1306.54" from="1466129926" to="896918472" departLane="best" type="bike_bicycle"/>
+    <trip id="bike545" depart="1308.94" from="93324106#0" to="-1472049211#8" departLane="best" type="bike_bicycle"/>
+    <trip id="bike546" depart="1311.34" from="668413488#1" to="-626702996" departLane="best" type="bike_bicycle"/>
+    <trip id="bike547" depart="1313.74" from="1379560692" to="1466128012#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike548" depart="1316.14" from="-902943003" to="-899737241#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike549" depart="1318.54" from="-644106340#1" to="-93324074#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike550" depart="1320.95" from="-29840348#4" to="1463699788" departLane="best" type="bike_bicycle"/>
+    <trip id="bike551" depart="1323.35" from="-1471144314#0" to="1463699787" departLane="best" type="bike_bicycle"/>
+    <trip id="bike552" depart="1325.75" from="93289832#0" to="-93686338#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike553" depart="1328.15" from="39819194#23" to="894818642" departLane="best" type="bike_bicycle"/>
+    <trip id="bike554" depart="1330.55" from="626709356#0" to="-626677737" departLane="best" type="bike_bicycle"/>
+    <trip id="bike555" depart="1332.95" from="-1474249822#0" to="-620642401#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike556" depart="1335.36" from="1420673316" to="626717733" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike557" depart="1337.76" from="240270212#1" to="-496293963#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike558" depart="1340.16" from="620756120#0" to="138533758" departLane="best" type="bike_bicycle"/>
+    <trip id="bike559" depart="1342.56" from="614353466#3" to="626716334" departLane="best" type="bike_bicycle"/>
+    <trip id="bike560" depart="1344.96" from="-93819370" to="94328793#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike561" depart="1347.36" from="1281387196#0" to="34617479#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike562" depart="1349.77" from="1471144315#1" to="93289844#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike563" depart="1352.17" from="1471144316#9" to="-363679482#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike564" depart="1354.57" from="-138533748" to="1273591566" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike565" depart="1356.97" from="-626654252" to="-668588592" departLane="best" type="bike_bicycle"/>
+    <trip id="bike566" depart="1359.37" from="-1379560693#0" to="146157870#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike567" depart="1361.77" from="-626679911" to="132061713#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike568" depart="1364.18" from="-1379560693#11" to="896918472" departLane="best" type="bike_bicycle"/>
+    <trip id="bike569" depart="1366.58" from="-1421465112" to="93289844#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike570" depart="1368.98" from="668789812#1" to="34131207#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike571" depart="1371.38" from="-97366523#1" to="1336889096#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike572" depart="1373.78" from="124148742" to="668622364#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike573" depart="1376.18" from="904405468#0" to="1315888363" departLane="best" type="bike_bicycle"/>
+    <trip id="bike574" depart="1378.59" from="626681960" to="363679482#5" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike575" depart="1380.99" from="-626803605#0" to="137635823#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike576" depart="1383.39" from="-237888799" to="-1463749801" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike577" depart="1385.79" from="-1466128012#1" to="93819370" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike578" depart="1388.19" from="-668617435" to="620660306#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike579" depart="1390.60" from="-97366510#0" to="-459923307" departLane="best" type="bike_bicycle"/>
+    <trip id="bike580" depart="1393.00" from="-540546026#1" to="1268301088#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike581" depart="1395.40" from="-93415274" to="1464489132" departLane="best" type="bike_bicycle"/>
+    <trip id="bike582" depart="1397.80" from="-256669025" to="-95910727#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike583" depart="1400.20" from="-620756148" to="-98260282#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike584" depart="1402.60" from="625321309" to="363679482#20" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike585" depart="1405.01" from="-138533742" to="-1472066136#7" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike586" depart="1407.41" from="39813242#1" to="38607199#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike587" depart="1409.81" from="93289836#0" to="93324086" departLane="best" type="bike_bicycle"/>
+    <trip id="bike588" depart="1412.21" from="-626932725#1" to="250700033#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike589" depart="1414.61" from="-1472110705" to="-93686338#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike590" depart="1417.01" from="959681946#3" to="614353463#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike591" depart="1419.42" from="-901127127" to="29840348#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike592" depart="1421.82" from="93686350#1" to="-897931663" departLane="best" type="bike_bicycle"/>
+    <trip id="bike593" depart="1424.22" from="626703001" to="39819194#34" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike594" depart="1426.62" from="626932711#1" to="625323523#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike595" depart="1429.02" from="34233964#1" to="1468722124" departLane="best" type="bike_bicycle"/>
+    <trip id="bike596" depart="1431.42" from="1472107794" to="1172018765" departLane="best" type="bike_bicycle"/>
+    <trip id="bike597" depart="1433.83" from="-677202890" to="-94328644" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike598" depart="1436.23" from="-34130899#2" to="-620760295" departLane="best" type="bike_bicycle"/>
+    <trip id="bike599" depart="1438.63" from="94328556#2" to="138533736#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike600" depart="1441.03" from="-39819194#11" to="-34283986#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike601" depart="1443.43" from="-1421470525" to="917597589#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike602" depart="1445.83" from="-1464281882" to="626835615#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike603" depart="1448.24" from="628206868#2" to="93415263" departLane="best" type="bike_bicycle"/>
+    <trip id="bike604" depart="1450.64" from="-132061713#4" to="-93324095#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike605" depart="1453.04" from="620660303#2" to="-34233964#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike606" depart="1455.44" from="626932723#0" to="626835616#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike607" depart="1457.84" from="626681955" to="-39819194#13" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike608" depart="1460.25" from="-93415268#6" to="-98409707#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike609" depart="1462.65" from="34130899#21" to="-626677743" departLane="best" type="bike_bicycle"/>
+    <trip id="bike610" depart="1465.05" from="-93686338#3" to="-672956937" departLane="best" type="bike_bicycle"/>
+    <trip id="bike611" depart="1467.45" from="540546026#1" to="1312775657#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike612" depart="1469.85" from="-98260278" to="-897931663" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike613" depart="1472.25" from="626681955" to="1356843740" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike614" depart="1474.66" from="628206868#2" to="-94328797#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike615" depart="1477.06" from="94328556#0" to="97366974" departLane="best" type="bike_bicycle"/>
+    <trip id="bike616" depart="1479.46" from="-94328589" to="-668622364#9" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike617" depart="1481.86" from="-894899726#0" to="1469565781" departLane="best" type="bike_bicycle"/>
+    <trip id="bike618" depart="1484.26" from="95910762#0" to="894503585" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike619" depart="1486.66" from="626673222#1" to="-34283993" departLane="best" type="bike_bicycle"/>
+    <trip id="bike620" depart="1489.07" from="81459448#10" to="1472052223" departLane="best" type="bike_bicycle"/>
+    <trip id="bike621" depart="1491.47" from="-1465328071" to="925096397#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike622" depart="1493.87" from="668622364#25" to="-672956937" departLane="best" type="bike_bicycle"/>
+    <trip id="bike623" depart="1496.27" from="620642402#3" to="-668413490#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike624" depart="1498.67" from="93289831#0" to="-34617484#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike625" depart="1501.07" from="-93415268#6" to="95910761#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike626" depart="1503.48" from="-39813236#1" to="132061707" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike627" depart="1505.88" from="-668622364#7" to="-132061714" departLane="best" type="bike_bicycle"/>
+    <trip id="bike628" depart="1508.28" from="-1375496274" to="1441811977#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike629" depart="1510.68" from="-459923308#5" to="98260283" departLane="best" type="bike_bicycle"/>
+    <trip id="bike630" depart="1513.08" from="-894853271" to="-132061716#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike631" depart="1515.48" from="162342901" to="668622364#28" departLane="best" type="bike_bicycle"/>
+    <trip id="bike632" depart="1517.89" from="-1472074766" to="-676719190#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike633" depart="1520.29" from="626932716#2" to="590327694" departLane="best" type="bike_bicycle"/>
+    <trip id="bike634" depart="1522.69" from="-93819370" to="-102243388#27" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike635" depart="1525.09" from="-1421942510" to="-626818666" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike636" depart="1527.49" from="628206868#2" to="1472049211#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike637" depart="1529.89" from="39819194#22" to="1469609356" departLane="best" type="bike_bicycle"/>
+    <trip id="bike638" depart="1532.30" from="-1469848695" to="-676719192#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike639" depart="1534.70" from="-626579410" to="-138533740" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike640" depart="1537.10" from="-93324072" to="668623627" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike641" depart="1539.50" from="-94328513#0" to="-296905755#23" departLane="best" type="bike_bicycle"/>
+    <trip id="bike642" depart="1541.90" from="93289831#0" to="298466970#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike643" depart="1544.31" from="-123170651#1" to="1463723516#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike644" depart="1546.71" from="-52023586#1" to="-34617479#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike645" depart="1549.11" from="-93324115#1" to="34131207#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike646" depart="1551.51" from="-496293964#1" to="102243388#22" departLane="best" type="bike_bicycle"/>
+    <trip id="bike647" depart="1553.91" from="296905755#7" to="-1472049211#18" departLane="best" type="bike_bicycle"/>
+    <trip id="bike648" depart="1556.31" from="97366500#0" to="-1468469770" departLane="best" type="bike_bicycle"/>
+    <trip id="bike649" depart="1558.72" from="-97366966" to="146157870#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike650" depart="1561.12" from="97366756#0" to="1472052221" departLane="best" type="bike_bicycle"/>
+    <trip id="bike651" depart="1563.52" from="-901091256#1" to="1363725524" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike652" depart="1565.92" from="1472049211#5" to="97366767" departLane="best" type="bike_bicycle"/>
+    <trip id="bike653" depart="1568.32" from="-614353463#1" to="-1268301085#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike654" depart="1570.72" from="625321308" to="-93415270" departLane="best" type="bike_bicycle"/>
+    <trip id="bike655" depart="1573.13" from="424234989" to="34283989#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike656" depart="1575.53" from="620756086" to="625321308" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike657" depart="1577.93" from="-626932724" to="-1383670162" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike658" depart="1580.33" from="102243388#26" to="81459448#7" departLane="best" type="bike_bicycle"/>
+    <trip id="bike659" depart="1582.73" from="-299232172#2" to="628206868#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike660" depart="1585.13" from="-94328635" to="590327693" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike661" depart="1587.54" from="1472046469" to="81459448#16" departLane="best" type="bike_bicycle"/>
+    <trip id="bike662" depart="1589.94" from="-138533730#1" to="627828388#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike663" depart="1592.34" from="-94328513#2" to="-676737034" departLane="best" type="bike_bicycle"/>
+    <trip id="bike664" depart="1594.74" from="-132061780#1" to="-620653049#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike665" depart="1597.14" from="-97366680" to="98259957" departLane="best" type="bike_bicycle"/>
+    <trip id="bike666" depart="1599.54" from="102243388#15" to="-626803605#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike667" depart="1601.95" from="614353463#3" to="-614353470#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike668" depart="1604.35" from="676737032" to="-93324068#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike669" depart="1606.75" from="-1472046473" to="-94328797#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike670" depart="1609.15" from="901108499" to="626579410" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike671" depart="1611.55" from="902943004#2" to="-97366497" departLane="best" type="bike_bicycle"/>
+    <trip id="bike672" depart="1613.96" from="97366497" to="1418259192" departLane="best" type="bike_bicycle"/>
+    <trip id="bike673" depart="1616.36" from="-97366491#2" to="94328793#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike674" depart="1618.76" from="-97366696#1" to="676719197" departLane="best" type="bike_bicycle"/>
+    <trip id="bike675" depart="1621.16" from="39819194#21" to="-1471706931" departLane="best" type="bike_bicycle"/>
+    <trip id="bike676" depart="1623.56" from="-1421942527" to="39813240#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike677" depart="1625.96" from="-626669759#1" to="299232172#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike678" depart="1628.37" from="-93324095#0" to="539806134" departLane="best" type="bike_bicycle"/>
+    <trip id="bike679" depart="1630.77" from="-670406188#2" to="-1379560693#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike680" depart="1633.17" from="676744021#1" to="-93686347" departLane="best" type="bike_bicycle"/>
+    <trip id="bike681" depart="1635.57" from="98409707#3" to="-668588592" departLane="best" type="bike_bicycle"/>
+    <trip id="bike682" depart="1637.97" from="97366597" to="95910764" departLane="best" type="bike_bicycle"/>
+    <trip id="bike683" depart="1640.37" from="-1420670228" to="34617482#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike684" depart="1642.78" from="-728306043" to="676719197" departLane="best" type="bike_bicycle"/>
+    <trip id="bike685" depart="1645.18" from="34130899#7" to="97366491#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike686" depart="1647.58" from="-1472758373" to="34130899#18" departLane="best" type="bike_bicycle"/>
+    <trip id="bike687" depart="1649.98" from="620919096#0" to="-1356842491#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike688" depart="1652.38" from="-138533744#4" to="628036346" departLane="best" type="bike_bicycle"/>
+    <trip id="bike689" depart="1654.78" from="-81459448#17" to="-959685478" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike690" depart="1657.19" from="1315889487" to="331954072#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike691" depart="1659.59" from="34130899#6" to="959681946#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike692" depart="1661.99" from="-894781833" to="626803605#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike693" depart="1664.39" from="132061724#2" to="1469833408" departLane="best" type="bike_bicycle"/>
+    <trip id="bike694" depart="1666.79" from="-917574704" to="363679482#32" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike695" depart="1669.19" from="-584071031" to="-29840348#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike696" depart="1671.60" from="459923309#1" to="1421470525" departLane="best" type="bike_bicycle"/>
+    <trip id="bike697" depart="1674.00" from="-896256833#1" to="1472074760" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike698" depart="1676.40" from="-614359002#1" to="-626932721" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike699" depart="1678.80" from="-93686345#1" to="98409707#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike700" depart="1681.20" from="-620756192#0" to="94328630" departLane="best" type="bike_bicycle"/>
+    <trip id="bike701" depart="1683.60" from="-95910758" to="-34130899#13" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike702" depart="1686.01" from="668622364#5" to="132061713#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike703" depart="1688.41" from="925096396" to="1279660526#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike704" depart="1690.81" from="-1463198572" to="496293965#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike705" depart="1693.21" from="668413491" to="-925096397#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike706" depart="1695.61" from="-668622364#25" to="-1464265847" departLane="best" type="bike_bicycle"/>
+    <trip id="bike707" depart="1698.02" from="102243388#11" to="93686320#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike708" depart="1700.42" from="668622364#25" to="620653049#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike709" depart="1702.82" from="93415268#6" to="34617482#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike710" depart="1705.22" from="625323523#2" to="1463692608" departLane="best" type="bike_bicycle"/>
+    <trip id="bike711" depart="1707.62" from="-1471738415" to="-620660296" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike712" depart="1710.02" from="-1472078665" to="668622364#24" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike713" depart="1712.43" from="-1268301085#2" to="1472052221" departLane="best" type="bike_bicycle"/>
+    <trip id="bike714" depart="1714.83" from="-818284999" to="676744017#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike715" depart="1717.23" from="123170657" to="34130899#9" departLane="best" type="bike_bicycle"/>
+    <trip id="bike716" depart="1719.63" from="-1459885190" to="-897931663" departLane="best" type="bike_bicycle"/>
+    <trip id="bike717" depart="1722.03" from="998911485" to="620730711" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike718" depart="1724.43" from="-97366948" to="626835611" departLane="best" type="bike_bicycle"/>
+    <trip id="bike719" depart="1726.84" from="626803606" to="-1471144316#10" departLane="best" type="bike_bicycle"/>
+    <trip id="bike720" depart="1729.24" from="97366491#7" to="34617501#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike721" depart="1731.64" from="-93827099" to="496293963#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike722" depart="1734.04" from="-668622364#13" to="93324116#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike723" depart="1736.44" from="620772815#5" to="34617484#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike724" depart="1738.84" from="-34130899#25" to="97366608#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike725" depart="1741.25" from="-93415259#3" to="94328513#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike726" depart="1743.65" from="-137631298" to="-34130899#20" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike727" depart="1746.05" from="-240270209#1" to="-39819194#10" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike728" depart="1748.45" from="-626803606" to="620642401#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike729" depart="1750.85" from="-668622364#19" to="95910741#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike730" depart="1753.25" from="-590020663" to="34617478#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike731" depart="1755.66" from="123170651#0" to="-34130899#24" departLane="best" type="bike_bicycle"/>
+    <trip id="bike732" depart="1758.06" from="-97366506#3" to="-39819194#28" departLane="best" type="bike_bicycle"/>
+    <trip id="bike733" depart="1760.46" from="93827113" to="-363679482#20" departLane="best" type="bike_bicycle"/>
+    <trip id="bike734" depart="1762.86" from="256669022#1" to="620756120#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike735" depart="1765.26" from="1421941357" to="916444533" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike736" depart="1767.67" from="1279660526#2" to="894897602" departLane="best" type="bike_bicycle"/>
+    <trip id="bike737" depart="1770.07" from="1472066136#25" to="209996710#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike738" depart="1772.47" from="209482757" to="626806697" departLane="best" type="bike_bicycle"/>
+    <trip id="bike739" depart="1774.87" from="-93289844#3" to="34617482#7" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike740" depart="1777.27" from="-97366491#3" to="34283986#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike741" depart="1779.67" from="-620919097#1" to="97366500#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike742" depart="1782.08" from="-95910731#1" to="676744018#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike743" depart="1784.48" from="34233963#1" to="-726591291#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike744" depart="1786.88" from="-1388246582" to="-146157870#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike745" depart="1789.28" from="-93415275#1" to="138533730#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike746" depart="1791.68" from="-34617482#1" to="34130899#13" departLane="best" type="bike_bicycle"/>
+    <trip id="bike747" depart="1794.08" from="459923308#2" to="93289841#10" departLane="best" type="bike_bicycle"/>
+    <trip id="bike748" depart="1796.49" from="97366506#1" to="-34233964#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike749" depart="1798.89" from="-894503584" to="1472074760" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike750" depart="1801.29" from="-626785530" to="1355337864" departLane="best" type="bike_bicycle"/>
+    <trip id="bike751" depart="1803.69" from="-620642401#1" to="-626710632#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike752" depart="1806.09" from="-1464255996#1" to="-676719200" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike753" depart="1808.49" from="-894909171" to="34233959#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike754" depart="1810.90" from="-543824536" to="93289848" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike755" depart="1813.30" from="-263159110" to="-93289841#10" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike756" depart="1815.70" from="1324320379" to="-901108499" departLane="best" type="bike_bicycle"/>
+    <trip id="bike757" depart="1818.10" from="620642402#3" to="1420673321" departLane="best" type="bike_bicycle"/>
+    <trip id="bike758" depart="1820.50" from="-97366664#0" to="1420673328" departLane="best" type="bike_bicycle"/>
+    <trip id="bike759" depart="1822.90" from="-626673227" to="-1315889491#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike760" depart="1825.31" from="94328526#0" to="1459878886#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike761" depart="1827.71" from="95910762#1" to="-620772396#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike762" depart="1830.11" from="-959684093#1" to="93415261#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike763" depart="1832.51" from="240270208#0" to="1368997282#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike764" depart="1834.91" from="-98260304" to="926087027#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike765" depart="1837.32" from="-93324118#0" to="93415261#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike766" depart="1839.72" from="39819194#23" to="626803606" departLane="best" type="bike_bicycle"/>
+    <trip id="bike767" depart="1842.12" from="-81459448#16" to="-97366693#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike768" depart="1844.52" from="132061713#0" to="-616819258#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike769" depart="1846.92" from="124148666#0" to="-1471144316#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike770" depart="1849.32" from="-97366508#1" to="626803607#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike771" depart="1851.73" from="-620756108" to="98259957" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike772" depart="1854.13" from="34130992#1" to="-299232170#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike773" depart="1856.53" from="97366502" to="-97366597" departLane="best" type="bike_bicycle"/>
+    <trip id="bike774" depart="1858.93" from="625323526" to="-93324116#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike775" depart="1861.33" from="93827106#0" to="626702993" departLane="best" type="bike_bicycle"/>
+    <trip id="bike776" depart="1863.73" from="-97366492" to="-138533725#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike777" depart="1866.14" from="-1472074764#1" to="-93324074#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike778" depart="1868.54" from="-94328801#0" to="132061721#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike779" depart="1870.94" from="1421942517" to="1463723516#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike780" depart="1873.34" from="-626818666" to="34131203#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike781" depart="1875.74" from="-296905755#17" to="98260274#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike782" depart="1878.14" from="496293963#0" to="-81459448#11" departLane="best" type="bike_bicycle"/>
+    <trip id="bike783" depart="1880.55" from="-628036346" to="894909171" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike784" depart="1882.95" from="-98260274#1" to="620642398#5" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike785" depart="1885.35" from="-626576523" to="865555395#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike786" depart="1887.75" from="-81459448#9" to="459923307" departLane="best" type="bike_bicycle"/>
+    <trip id="bike787" depart="1890.15" from="97366597" to="250700038#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike788" depart="1892.55" from="626583968#0" to="620756192#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike789" depart="1894.96" from="34283004#0" to="-132061714" departLane="best" type="bike_bicycle"/>
+    <trip id="bike790" depart="1897.36" from="-94328802" to="97366608#5" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike791" depart="1899.76" from="620928648#0" to="627828388#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike792" depart="1902.16" from="1324320379" to="620756120#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike793" depart="1904.56" from="1363722320" to="-39819194#35" departLane="best" type="bike_bicycle"/>
+    <trip id="bike794" depart="1906.96" from="1471709291" to="34283002#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike795" depart="1909.37" from="668392578" to="-34617495" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike796" depart="1911.77" from="34131201#1" to="-1324296414#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike797" depart="1914.17" from="94328563" to="-296905755#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike798" depart="1916.57" from="-123170659#2" to="-901167687#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike799" depart="1918.97" from="-237888800" to="540546026#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike800" depart="1921.38" from="-93289836#2" to="626932725#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike801" depart="1923.78" from="93324111#1" to="93324084#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike802" depart="1926.18" from="459923309#2" to="-1464262524" departLane="best" type="bike_bicycle"/>
+    <trip id="bike803" depart="1928.58" from="-1472074767" to="-620756083" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike804" depart="1930.98" from="-626806696" to="39813241" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike805" depart="1933.38" from="-97366948" to="-901167687#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike806" depart="1935.79" from="-299232170#5" to="94328526#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike807" depart="1938.19" from="-668588597#0" to="-93827110" departLane="best" type="bike_bicycle"/>
+    <trip id="bike808" depart="1940.59" from="620756087" to="620756120#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike809" depart="1942.99" from="1472066137" to="590020662" departLane="best" type="bike_bicycle"/>
+    <trip id="bike810" depart="1945.39" from="1459878886#0" to="-614357148#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike811" depart="1947.79" from="-539803287#2" to="1472066136#19" departLane="best" type="bike_bicycle"/>
+    <trip id="bike812" depart="1950.20" from="-39813242#4" to="97366685#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike813" depart="1952.60" from="-625323522" to="-676719196" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike814" depart="1955.00" from="-34617495" to="616598668" departLane="best" type="bike_bicycle"/>
+    <trip id="bike815" depart="1957.40" from="-626710631#2" to="-93686338#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike816" depart="1959.80" from="93686340" to="670625762" departLane="best" type="bike_bicycle"/>
+    <trip id="bike817" depart="1962.20" from="-620660306#1" to="-34130899#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike818" depart="1964.61" from="34130899#22" to="-95910762#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike819" depart="1967.01" from="97366603" to="894808085" departLane="best" type="bike_bicycle"/>
+    <trip id="bike820" depart="1969.41" from="94328797#1" to="676744018#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike821" depart="1971.81" from="-620995885#0" to="-676719191" departLane="best" type="bike_bicycle"/>
+    <trip id="bike822" depart="1974.21" from="363679482#6" to="-93415275#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike823" depart="1976.61" from="-93686333" to="-626835615#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike824" depart="1979.02" from="1464263640#1" to="256669025" departLane="best" type="bike_bicycle"/>
+    <trip id="bike825" depart="1981.42" from="-52023586#3" to="39819194#33" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike826" depart="1983.82" from="-98259957" to="34617482#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike827" depart="1986.22" from="-1369522342" to="102243388#10" departLane="best" type="bike_bicycle"/>
+    <trip id="bike828" depart="1988.62" from="620756083" to="-102243388#26" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike829" depart="1991.03" from="123170650#0" to="94497551" departLane="best" type="bike_bicycle"/>
+    <trip id="bike830" depart="1993.43" from="-93289822" to="95910728#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike831" depart="1995.83" from="865555395#1" to="1379560693#12" departLane="best" type="bike_bicycle"/>
+    <trip id="bike832" depart="1998.23" from="-34284001#0" to="97366570" departLane="best" type="bike_bicycle"/>
+    <trip id="bike833" depart="2000.63" from="-626803599" to="363679482#16" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike834" depart="2003.03" from="93289837#3" to="-1472066136#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike835" depart="2005.44" from="39813240#0" to="95910730" departLane="best" type="bike_bicycle"/>
+    <trip id="bike836" depart="2007.84" from="93289849" to="-459923309#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike837" depart="2010.24" from="894893656" to="-459927076#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike838" depart="2012.64" from="93324106#0" to="98409707#7" departLane="best" type="bike_bicycle"/>
+    <trip id="bike839" depart="2015.04" from="-903379107" to="1388246582" departLane="best" type="bike_bicycle"/>
+    <trip id="bike840" depart="2017.44" from="93686345#2" to="97366549" departLane="best" type="bike_bicycle"/>
+    <trip id="bike841" depart="2019.85" from="93415267" to="93324113" departLane="best" type="bike_bicycle"/>
+    <trip id="bike842" depart="2022.25" from="-1172004132" to="1472758379" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike843" depart="2024.65" from="-1469833409" to="97366925#6" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike844" depart="2027.05" from="-620756181" to="98259957" departLane="best" type="bike_bicycle"/>
+    <trip id="bike845" depart="2029.45" from="102243388#16" to="138533758" departLane="best" type="bike_bicycle"/>
+    <trip id="bike846" depart="2031.85" from="-94328779#1" to="-614357150" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike847" depart="2034.26" from="-94328526#5" to="-626924311" departLane="best" type="bike_bicycle"/>
+    <trip id="bike848" depart="2036.66" from="-34131207#0" to="625323516" departLane="best" type="bike_bicycle"/>
+    <trip id="bike849" depart="2039.06" from="625322276#0" to="1472758379" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike850" depart="2041.46" from="614357143#1" to="-459923314" departLane="best" type="bike_bicycle"/>
+    <trip id="bike851" depart="2043.86" from="670406188#1" to="93686345#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike852" depart="2046.26" from="626835613#1" to="1463723516#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike853" depart="2048.67" from="-1459885191" to="39819194#30" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike854" depart="2051.07" from="-34130992#0" to="-34284001#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike855" depart="2053.47" from="-626806690#0" to="-626710632#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike856" depart="2055.87" from="-614357151#1" to="-626673227" departLane="best" type="bike_bicycle"/>
+    <trip id="bike857" depart="2058.27" from="614353463#5" to="97366491#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike858" depart="2060.67" from="-626583970" to="620756155" departLane="best" type="bike_bicycle"/>
+    <trip id="bike859" depart="2063.08" from="-1207350252#1" to="38192167" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike860" depart="2065.48" from="34283989#0" to="-1464255996#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike861" depart="2067.88" from="-1471463199#0" to="-894898375" departLane="best" type="bike_bicycle"/>
+    <trip id="bike862" depart="2070.28" from="-93289820" to="1443972622#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike863" depart="2072.68" from="-626681956#0" to="-299232170#14" departLane="best" type="bike_bicycle"/>
+    <trip id="bike864" depart="2075.09" from="93324075#0" to="-676744020#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike865" depart="2077.49" from="1464262525" to="-620928648#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike866" depart="2079.89" from="-1472066136#22" to="-363679482#17" departLane="best" type="bike_bicycle"/>
+    <trip id="bike867" depart="2082.29" from="540295052#0" to="34130899#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike868" depart="2084.69" from="-93289844#0" to="1472049211#10" departLane="best" type="bike_bicycle"/>
+    <trip id="bike869" depart="2087.09" from="-94328793#1" to="1471144316#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike870" depart="2089.50" from="296905755#6" to="-620926496" departLane="best" type="bike_bicycle"/>
+    <trip id="bike871" depart="2091.90" from="-540546026#0" to="626681962#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike872" depart="2094.30" from="755548086" to="-1471712692" departLane="best" type="bike_bicycle"/>
+    <trip id="bike873" depart="2096.70" from="-93686346" to="614357151#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike874" depart="2099.10" from="-1421941359" to="1472078663" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike875" depart="2101.50" from="-138533725#1" to="1472046471" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike876" depart="2103.91" from="-97366516#0" to="1474249823" departLane="best" type="bike_bicycle"/>
+    <trip id="bike877" depart="2106.31" from="-233831601" to="-93289841#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike878" depart="2108.71" from="-97366706" to="-299232170#10" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike879" depart="2111.11" from="-34617482#6" to="250700034" departLane="best" type="bike_bicycle"/>
+    <trip id="bike880" depart="2113.51" from="-1463699794" to="1463699788" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike881" depart="2115.91" from="626681955" to="132061714" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike882" depart="2118.32" from="-97366633" to="132061721#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike883" depart="2120.72" from="-1379560693#19" to="1326447013" departLane="best" type="bike_bicycle"/>
+    <trip id="bike884" depart="2123.12" from="626679906#0" to="620756176#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike885" depart="2125.52" from="-902943004#0" to="894503585" departLane="best" type="bike_bicycle"/>
+    <trip id="bike886" depart="2127.92" from="539803286#1" to="233831601" departLane="best" type="bike_bicycle"/>
+    <trip id="bike887" depart="2130.32" from="-132310521#1" to="-93415268#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike888" depart="2132.73" from="-138533735#1" to="98260282#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike889" depart="2135.13" from="93686342#1" to="-1469827584" departLane="best" type="bike_bicycle"/>
+    <trip id="bike890" depart="2137.53" from="93686340" to="-1324296414#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike891" depart="2139.93" from="-93289831#1" to="626835610" departLane="best" type="bike_bicycle"/>
+    <trip id="bike892" depart="2142.33" from="620660303#0" to="97366754" departLane="best" type="bike_bicycle"/>
+    <trip id="bike893" depart="2144.74" from="1472107794" to="1171990064" departLane="best" type="bike_bicycle"/>
+    <trip id="bike894" depart="2147.14" from="98259957" to="-959684432" departLane="best" type="bike_bicycle"/>
+    <trip id="bike895" depart="2149.54" from="676744020#3" to="93827124" departLane="best" type="bike_bicycle"/>
+    <trip id="bike896" depart="2151.94" from="-894874480" to="52023586#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike897" depart="2154.34" from="296905755#20" to="1471144317#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike898" depart="2156.74" from="-34130899#10" to="1471144316#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike899" depart="2159.15" from="-98259928" to="620772815#6" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike900" depart="2161.55" from="-39813240#1" to="-102243388#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike901" depart="2163.95" from="-124148751#0" to="-81459448#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike902" depart="2166.35" from="-98260273#2" to="894888262" departLane="best" type="bike_bicycle"/>
+    <trip id="bike903" depart="2168.75" from="-540546026#0" to="-93415275#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike904" depart="2171.15" from="-620660882#1" to="95910732#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike905" depart="2173.56" from="39819194#12" to="-296905755#9" departLane="best" type="bike_bicycle"/>
+    <trip id="bike906" depart="2175.96" from="626681960" to="102243388#9" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike907" depart="2178.36" from="620660303#1" to="93415263" departLane="best" type="bike_bicycle"/>
+    <trip id="bike908" depart="2180.76" from="-123170650#2" to="-620756077" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike909" depart="2183.16" from="-1464281882" to="-1339734931" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike910" depart="2185.56" from="138533740" to="614357148#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike911" depart="2187.97" from="-1353594703" to="625325428" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike912" depart="2190.37" from="-926093060" to="-626673222#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike913" depart="2192.77" from="-363679482#39" to="93289844#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike914" depart="2195.17" from="-1379560693#10" to="1457062155#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike915" depart="2197.57" from="-620919096#1" to="865555395#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike916" depart="2199.97" from="39819194#6" to="-925096397#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike917" depart="2202.38" from="138533744#1" to="421919469" departLane="best" type="bike_bicycle"/>
+    <trip id="bike918" depart="2204.78" from="-626797294" to="-81459448#8" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike919" depart="2207.18" from="-1472758378" to="39813236#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike920" depart="2209.58" from="-39723718#0" to="-81459448#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike921" depart="2211.98" from="-138533724" to="959681946#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike922" depart="2214.38" from="1471144316#4" to="1231313277" departLane="best" type="bike_bicycle"/>
+    <trip id="bike923" depart="2216.79" from="-959685478" to="97366684#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike924" depart="2219.19" from="93827113" to="39819194#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike925" depart="2221.59" from="621162527#0" to="-925096396" departLane="best" type="bike_bicycle"/>
+    <trip id="bike926" depart="2223.99" from="-93289844#3" to="-34617505#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike927" depart="2226.39" from="-94328801#0" to="926093062" departLane="best" type="bike_bicycle"/>
+    <trip id="bike928" depart="2228.80" from="-626579409#1" to="616832430" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike929" depart="2231.20" from="626677744" to="94328568" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike930" depart="2233.60" from="1279660522" to="97366625#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike931" depart="2236.00" from="1268301085#2" to="-34283976#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike932" depart="2238.40" from="-52023586#3" to="-620730419#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike933" depart="2240.80" from="1472758381" to="94328788#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike934" depart="2243.21" from="668588597#0" to="-1472066136#23" departLane="best" type="bike_bicycle"/>
+    <trip id="bike935" depart="2245.61" from="39819194#10" to="-614353468#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike936" depart="2248.01" from="-620642402#0" to="459923297" departLane="best" type="bike_bicycle"/>
+    <trip id="bike937" depart="2250.41" from="1420673322" to="93324089" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike938" depart="2252.81" from="-34233965#0" to="626797293" departLane="best" type="bike_bicycle"/>
+    <trip id="bike939" depart="2255.21" from="39813242#3" to="1472066136#22" departLane="best" type="bike_bicycle"/>
+    <trip id="bike940" depart="2257.62" from="-95910726" to="93324075#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike941" depart="2260.02" from="-626932724" to="97366500#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike942" depart="2262.42" from="-123170650#2" to="95910731#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike943" depart="2264.82" from="95910737#2" to="-299232170#14" departLane="best" type="bike_bicycle"/>
+    <trip id="bike944" depart="2267.22" from="998911485" to="1379560693#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike945" depart="2269.62" from="-52023586#3" to="32744073" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike946" depart="2272.03" from="-34617482#3" to="94328589" departLane="best" type="bike_bicycle"/>
+    <trip id="bike947" depart="2274.43" from="123170659#0" to="626934850" departLane="best" type="bike_bicycle"/>
+    <trip id="bike948" depart="2276.83" from="-676744014#1" to="-627828388#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike949" depart="2279.23" from="-97366625#2" to="1420670229" departLane="best" type="bike_bicycle"/>
+    <trip id="bike950" depart="2281.63" from="-1464262527" to="97366775" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike951" depart="2284.03" from="-94328788#2" to="901560396" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike952" depart="2286.44" from="-93289841#11" to="1472074764#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike953" depart="2288.84" from="-39723718#1" to="-34617482#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike954" depart="2291.24" from="-614357151#1" to="95910727#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike955" depart="2293.64" from="1339734931" to="102243388#26" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike956" depart="2296.04" from="-240270209#0" to="-93289844#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike957" depart="2298.45" from="-894894604" to="899737241#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike958" depart="2300.85" from="34233963#1" to="-626924311" departLane="best" type="bike_bicycle"/>
+    <trip id="bike959" depart="2303.25" from="626785533#3" to="97366608#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike960" depart="2305.65" from="1472066136#28" to="138533749" departLane="best" type="bike_bicycle"/>
+    <trip id="bike961" depart="2308.05" from="-29840348#5" to="670406188#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike962" depart="2310.45" from="-298737939" to="620756093" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike963" depart="2312.86" from="-95910742" to="94328631" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike964" depart="2315.26" from="102243388#11" to="34617497" departLane="best" type="bike_bicycle"/>
+    <trip id="bike965" depart="2317.66" from="-1379560693#4" to="-1339781661" departLane="best" type="bike_bicycle"/>
+    <trip id="bike966" depart="2320.06" from="668588596#1" to="95910756#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike967" depart="2322.46" from="299232170#11" to="626803607#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike968" depart="2324.86" from="-93289839#0" to="916444533" departLane="best" type="bike_bicycle"/>
+    <trip id="bike969" depart="2327.27" from="-39819194#33" to="616819258#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike970" depart="2329.67" from="-1172004132" to="1459878887" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike971" depart="2332.07" from="-894818642" to="34233964#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike972" depart="2334.47" from="-95910731#1" to="138533742" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike973" depart="2336.87" from="-1171985591" to="1472049211#22" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike974" depart="2339.27" from="-620660880" to="97366734" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike975" depart="2341.68" from="-123170655" to="81459448#6" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike976" depart="2344.08" from="34130899#10" to="676744021#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike977" depart="2346.48" from="93289841#2" to="-256669022#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike978" depart="2348.88" from="-1463749802" to="-34617505#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike979" depart="2351.28" from="-34283976#3" to="1468722124" departLane="best" type="bike_bicycle"/>
+    <trip id="bike980" depart="2353.68" from="-93289821#0" to="1472107794" departLane="best" type="bike_bicycle"/>
+    <trip id="bike981" depart="2356.09" from="97366925#4" to="-625323517#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike982" depart="2358.49" from="34233960#2" to="926093059" departLane="best" type="bike_bicycle"/>
+    <trip id="bike983" depart="2360.89" from="233831600#0" to="93289837#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike984" depart="2363.29" from="616819258#2" to="-1472066136#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike985" depart="2365.69" from="-894892932#1" to="1472049211#6" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike986" depart="2368.09" from="-1377032936" to="-123170656#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike987" depart="2370.50" from="-299232170#11" to="1421675870#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike988" depart="2372.90" from="-93415261#3" to="668413492#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike989" depart="2375.30" from="1315888353" to="93289837#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike990" depart="2377.70" from="-1463749799" to="1469829047" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike991" depart="2380.10" from="-132061723" to="-620756150" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike992" depart="2382.51" from="676744018#0" to="93415271" departLane="best" type="bike_bicycle"/>
+    <trip id="bike993" depart="2384.91" from="-94328803#1" to="-138533735#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike994" depart="2387.31" from="-1418581737" to="94328796" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike995" depart="2389.71" from="925096397#0" to="1472074770" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike996" depart="2392.11" from="-1312775656" to="94328803#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike997" depart="2394.51" from="-626709356#0" to="97366518#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike998" depart="2396.92" from="137631288" to="626681956#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike999" depart="2399.32" from="363679482#36" to="-97366664#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1000" depart="2401.72" from="-1421470525" to="-39813236#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1001" depart="2404.12" from="-496293964#0" to="901091256#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1002" depart="2406.52" from="-901091254" to="93686345#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1003" depart="2408.92" from="-626932723#0" to="626703004" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1004" depart="2411.33" from="-1472107795" to="98259944" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1005" depart="2413.73" from="39813242#2" to="1423475928" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1006" depart="2416.13" from="97366498#1" to="-1421467304" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1007" depart="2418.53" from="-93415268#3" to="901498887" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1008" depart="2420.93" from="-668413489" to="626835610" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1009" depart="2423.33" from="94328797#2" to="-97366627" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1010" depart="2425.74" from="620756120#2" to="-132310513#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1011" depart="2428.14" from="-620660306#0" to="98260278" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1012" depart="2430.54" from="-95910755" to="-94328493#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1013" depart="2432.94" from="93827112#2" to="123170659#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1014" depart="2435.34" from="34130899#8" to="39813236#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1015" depart="2437.74" from="-1459878887" to="34233965#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1016" depart="2440.15" from="626663602#0" to="620660303#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1017" depart="2442.55" from="-1441811977#0" to="-363679482#20" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1018" depart="2444.95" from="363679482#32" to="34617463" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1019" depart="2447.35" from="496293963#2" to="-902938523" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1020" depart="2449.75" from="-1469829046" to="-102243388#26" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1021" depart="2452.16" from="-626673226" to="-94328556#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1022" depart="2454.56" from="-620653049#0" to="-34283002#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1023" depart="2456.96" from="-34233963#1" to="1312775657#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1024" depart="2459.36" from="124148744" to="-98260276#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1025" depart="2461.76" from="-1268301085#2" to="-93827107#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1026" depart="2464.16" from="-626806694" to="-97366491#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1027" depart="2466.57" from="-620995885#6" to="-97366500#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1028" depart="2468.97" from="-1459352158" to="93827103#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1029" depart="2471.37" from="93289831#0" to="97366753" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1030" depart="2473.77" from="132061716#1" to="-39819194#32" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1031" depart="2476.17" from="-894897602" to="-34283995#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1032" depart="2478.57" from="-626579410" to="138533756#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1033" depart="2480.98" from="-138533732" to="124148750#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1034" depart="2483.38" from="-93324074#3" to="138533730#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1035" depart="2485.78" from="-1421470525" to="-626785533#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1036" depart="2488.18" from="-539803287#3" to="34283984" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1037" depart="2490.58" from="1383670162" to="-620642398#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1038" depart="2492.98" from="94328591" to="-93324068#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1039" depart="2495.39" from="1468469771" to="676744017#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1040" depart="2497.79" from="-626932712" to="-93324076#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1041" depart="2500.19" from="626709356#2" to="93289838" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1042" depart="2502.59" from="97366498#1" to="-34283984" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1043" depart="2504.99" from="-626797294" to="95910762#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1044" depart="2507.39" from="-34284004" to="-901167689#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1045" depart="2509.80" from="95910756#0" to="97366637" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1046" depart="2512.20" from="-620995885#4" to="590020673#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1047" depart="2514.60" from="-95910758" to="209950117#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1048" depart="2517.00" from="-52023586#3" to="-95910739#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1049" depart="2519.40" from="626710631#3" to="-97366585#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1050" depart="2521.80" from="-1471144314#0" to="1472074770" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1051" depart="2524.21" from="1379560693#8" to="1472046465" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1052" depart="2526.61" from="34131205#1" to="1472049211#17" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1053" depart="2529.01" from="94328789#0" to="1324296414#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1054" depart="2531.41" from="363679482#17" to="1268301088#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1055" depart="2533.81" from="-620995885#4" to="590020661#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1056" depart="2536.22" from="626716326" to="671183186" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1057" depart="2538.62" from="-93289831#2" to="1421470525" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1058" depart="2541.02" from="1472049211#18" to="-626681961" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1059" depart="2543.42" from="256669022#1" to="620660877" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1060" depart="2545.82" from="625321309" to="-1471144316#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1061" depart="2548.22" from="97366925#6" to="1379560693#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1062" depart="2550.63" from="-926077138" to="1459885191" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1063" depart="2553.03" from="93324111#1" to="543828543" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1064" depart="2555.43" from="102243388#17" to="668622364#25" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1065" depart="2557.83" from="-676744014#1" to="93686342#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1066" depart="2560.23" from="-98409707#0" to="34617482#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1067" depart="2562.63" from="-1459878886#0" to="626835610" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1068" depart="2565.04" from="250700040" to="-93827112#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1069" depart="2567.44" from="1472758383" to="-1383670162" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1070" depart="2569.84" from="97366659#2" to="459923314" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1071" depart="2572.24" from="-925096397#3" to="626681956#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1072" depart="2574.64" from="95910761#0" to="123170656#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1073" depart="2577.04" from="-1172018765" to="-626932713#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1074" depart="2579.45" from="-97366608#0" to="1464262521" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1075" depart="2581.85" from="1355337862#1" to="209950114#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1076" depart="2584.25" from="-93686341" to="-97366523#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1077" depart="2586.65" from="620756117" to="268535777" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1078" depart="2589.05" from="-97366497" to="-93415270" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1079" depart="2591.45" from="-124148753#2" to="-250700033#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1080" depart="2593.86" from="-93289844#0" to="97366523#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1081" depart="2596.26" from="-1471144316#7" to="95910741#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1082" depart="2598.66" from="-1472110705" to="-901091257" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1083" depart="2601.06" from="-94328495#2" to="-620756079" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1084" depart="2603.46" from="-95910731#1" to="1376387140" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1085" depart="2605.87" from="-93415269" to="608876679#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1086" depart="2608.27" from="-626785530" to="-81459448#16" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1087" depart="2610.67" from="626681961" to="-298466970#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1088" depart="2613.07" from="668622364#17" to="363679482#25" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1089" depart="2615.47" from="34130899#24" to="-39819194#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1090" depart="2617.87" from="97366659#3" to="-626702998" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1091" depart="2620.28" from="-39819194#34" to="-97366952" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1092" depart="2622.68" from="-34130899#9" to="34617485#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1093" depart="2625.08" from="-93415259#2" to="-132061724#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1094" depart="2627.48" from="1464258517" to="-620642401#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1095" depart="2629.88" from="1379560693#8" to="-97366506#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1096" depart="2632.28" from="360118124" to="-620730434" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1097" depart="2634.69" from="608876678" to="728306043" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1098" depart="2637.09" from="726589588" to="-590020673#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1099" depart="2639.49" from="-626806698#1" to="132061723" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1100" depart="2641.89" from="-616598668" to="93289841#9" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1101" depart="2644.29" from="-97366998" to="34617484#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1102" depart="2646.69" from="138533736#0" to="34130899#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1103" depart="2649.10" from="137631288" to="-93686320#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1104" depart="2651.50" from="668413491" to="34233961#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1105" depart="2653.90" from="-625323521" to="34131205#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1106" depart="2656.30" from="-1459352158" to="-34283004#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1107" depart="2658.70" from="-34130899#3" to="590020663" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1108" depart="2661.10" from="-97366608#0" to="102243388#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1109" depart="2663.51" from="-1472074767" to="-97366491#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1110" depart="2665.91" from="-34131205#2" to="34617479#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1111" depart="2668.31" from="34283995#1" to="363679482#13" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1112" depart="2670.71" from="998911486" to="1472052224" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1113" depart="2673.11" from="-95910747#0" to="-34284001#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1114" depart="2675.51" from="-626709356#0" to="1315889491#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1115" depart="2677.92" from="-137631286" to="-94328526#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1116" depart="2680.32" from="-1172004132" to="-34283985#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1117" depart="2682.72" from="626709356#1" to="97366570" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1118" depart="2685.12" from="-97366516#0" to="138534584" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1119" depart="2687.52" from="34233961#1" to="102243388#19" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1120" depart="2689.93" from="-1443972622#0" to="-132310521#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1121" depart="2692.33" from="620642398#6" to="-676726425" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1122" depart="2694.73" from="-620660880" to="1471144316#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1123" depart="2697.13" from="-29840348#5" to="132061723" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1124" depart="2699.53" from="52023726" to="626806692" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1125" depart="2701.93" from="-1471144316#0" to="626932725#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1126" depart="2704.34" from="626803606" to="-94328793#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1127" depart="2706.74" from="626797292" to="-1379560693#19" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1128" depart="2709.14" from="38607199#1" to="1472046466" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1129" depart="2711.54" from="97366925#0" to="-233831600#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1130" depart="2713.94" from="626932716#3" to="626679906#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1131" depart="2716.34" from="-625323522" to="98409712#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1132" depart="2718.75" from="-93827099" to="-93686337#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1133" depart="2721.15" from="98260266" to="626934850" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1134" depart="2723.55" from="-459923313" to="81459448#12" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1135" depart="2725.95" from="137635823#0" to="-93686341" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1136" depart="2728.35" from="363679482#28" to="34284002#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1137" depart="2730.75" from="-296905755#6" to="-34283995#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1138" depart="2733.16" from="-34617484#2" to="-620756079" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1139" depart="2735.56" from="-1379560693#8" to="-93686344" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1140" depart="2737.96" from="-620756129" to="1471144316#8" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1141" depart="2740.36" from="-626806690#0" to="614357151#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1142" depart="2742.76" from="672956938" to="98259927" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1143" depart="2745.16" from="34130899#7" to="-1472074763" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1144" depart="2747.57" from="95910739#2" to="668588597#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1145" depart="2749.97" from="93324095#2" to="98260278" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1146" depart="2752.37" from="676744017#0" to="-34130899#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1147" depart="2754.77" from="676737032" to="-626716327" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1148" depart="2757.17" from="363679482#3" to="894914362" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1149" depart="2759.58" from="620642401#0" to="459923309#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1150" depart="2761.98" from="-95910747#0" to="220091424" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1151" depart="2764.38" from="-620642402#1" to="102243388#14" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1152" depart="2766.78" from="-93827112#0" to="34284005" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1153" depart="2769.18" from="-97366684#0" to="-668622364#21" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1154" depart="2771.58" from="93686345#1" to="-94328799" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1155" depart="2773.99" from="94328660" to="-93289841#10" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1156" depart="2776.39" from="-102243388#18" to="626932724" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1157" depart="2778.79" from="421919469" to="620995885#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1158" depart="2781.19" from="-94328526#2" to="39813244" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1159" depart="2783.59" from="-676726424" to="-1464263640#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1160" depart="2785.99" from="-98260279" to="-620919097#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1161" depart="2788.40" from="-93324116#1" to="-620756176#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1162" depart="2790.80" from="-620642402#1" to="894909171" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1163" depart="2793.20" from="1315888362#0" to="138533735#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1164" depart="2795.60" from="-668622364#0" to="52023533" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1165" depart="2798.00" from="-1353297116" to="-1485584464" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1166" depart="2800.40" from="620928649" to="132061782" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1167" depart="2802.81" from="-1472046473" to="93289836#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1168" depart="2805.21" from="-93686320#0" to="-102243388#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1169" depart="2807.61" from="34283976#0" to="-34233967#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1170" depart="2810.01" from="162342901" to="-363679482#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1171" depart="2812.41" from="93686338#2" to="-668413493" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1172" depart="2814.81" from="240270208#1" to="-626717733" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1173" depart="2817.22" from="-296905755#3" to="-97366625#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1174" depart="2819.62" from="-626669758#1" to="614353468#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1175" depart="2822.02" from="-39819194#10" to="496293960#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1176" depart="2824.42" from="-1172004132" to="590327693" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1177" depart="2826.82" from="626710632#0" to="98259944" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1178" depart="2829.22" from="-93324076#0" to="-34233968" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1179" depart="2831.63" from="-138533756#0" to="-959692369#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1180" depart="2834.03" from="39819194#38" to="-233831600#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1181" depart="2836.43" from="-626702998" to="93415260" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1182" depart="2838.83" from="-1472074766" to="626932723#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1183" depart="2841.23" from="614353463#1" to="-34283003#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1184" depart="2843.64" from="98259957" to="-34617478#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1185" depart="2846.04" from="-98259953" to="-123170650#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1186" depart="2848.44" from="39723718#3" to="34283989#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1187" depart="2850.84" from="-237888800" to="-98409712#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1188" depart="2853.24" from="34233967#2" to="93289839#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1189" depart="2855.64" from="-1459885191" to="-207463555" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1190" depart="2858.05" from="608876679#1" to="296905755#12" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1191" depart="2860.45" from="-894909171" to="97366561" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1192" depart="2862.85" from="-626709356#0" to="-34283999#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1193" depart="2865.25" from="-620730419#1" to="-1472049211#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1194" depart="2867.65" from="124148666#0" to="299232170#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1195" depart="2870.05" from="1441811977#1" to="628206868#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1196" depart="2872.46" from="34283981" to="926093059" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1197" depart="2874.86" from="256669022#0" to="-81459448#8" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1198" depart="2877.26" from="540295052#0" to="-677202888#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1199" depart="2879.66" from="-137631293" to="93686350#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1200" depart="2882.06" from="94328797#1" to="138533762" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1201" depart="2884.46" from="1383670162" to="1469829047" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1202" depart="2886.87" from="97366523#0" to="98259929" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1203" depart="2889.27" from="93686340" to="-34233967#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1204" depart="2891.67" from="676719192#1" to="1472758381" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1205" depart="2894.07" from="-81459448#13" to="52023586#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1206" depart="2896.47" from="620642402#1" to="97366491#8" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1207" depart="2898.87" from="620756077" to="-1268301088#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1208" depart="2901.28" from="-138533746" to="-627828388#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1209" depart="2903.68" from="-132061716#5" to="-1463699787" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1210" depart="2906.08" from="625322273" to="1459885191" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1211" depart="2908.48" from="1471470965" to="1426830747" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1212" depart="2910.88" from="-93289841#8" to="614357143#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1213" depart="2913.29" from="-1441811977#1" to="1471144316#10" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1214" depart="2915.69" from="1464263641" to="-668622364#19" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1215" depart="2918.09" from="-626679906#1" to="1463699792" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1216" depart="2920.49" from="-34617480#1" to="728306042" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1217" depart="2922.89" from="-98260283" to="-97366518#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1218" depart="2925.29" from="1472049211#20" to="901091256#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1219" depart="2927.70" from="34131203#1" to="-1466128013" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1220" depart="2930.10" from="34617479#3" to="620995885#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1221" depart="2932.50" from="668588592" to="-1443972622#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1222" depart="2934.90" from="-1459885190" to="124148750#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1223" depart="2937.30" from="-93827115" to="34130899#23" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1224" depart="2939.70" from="-626679905" to="626575324" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1225" depart="2942.11" from="496293964#1" to="-299232172#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1226" depart="2944.51" from="363679482#15" to="614357143#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1227" depart="2946.91" from="-296905755#22" to="97366491#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1228" depart="2949.31" from="-97366756#2" to="668413486" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1229" depart="2951.71" from="38607203#0" to="-39819194#21" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1230" depart="2954.11" from="-620642402#3" to="93415268#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1231" depart="2956.52" from="620756086" to="-132061780#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1232" depart="2958.92" from="626679906#1" to="-668413488#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1233" depart="2961.32" from="-138533735#1" to="620657369#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1234" depart="2963.72" from="132310521#1" to="-1471144319#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1235" depart="2966.12" from="-94328495#2" to="-94328556#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1236" depart="2968.52" from="-97366492" to="1472107798" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1237" depart="2970.93" from="-81459448#6" to="-626806698#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1238" depart="2973.33" from="-1466128012#0" to="207463555" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1239" depart="2975.73" from="39813236#0" to="-626579409#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1240" depart="2978.13" from="-97366578" to="-1383670162" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1241" depart="2980.53" from="676719200" to="-626703004" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1242" depart="2982.93" from="-94328794" to="-959692369#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1243" depart="2985.34" from="-233831601" to="95657778" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1244" depart="2987.74" from="672956937" to="1472049211#6" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1245" depart="2990.14" from="93324066" to="625326390" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1246" depart="2992.54" from="-93324070#0" to="-93289821#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1247" depart="2994.94" from="-93289844#1" to="620756093" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1248" depart="2997.35" from="-620657373" to="-1471470965" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1249" depart="2999.75" from="-894808085" to="1441811977#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1250" depart="3002.15" from="928287207#1" to="-52023586#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1251" depart="3004.55" from="626677741" to="97366775" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1252" depart="3006.95" from="94328793#3" to="-1469827584" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1253" depart="3009.35" from="-94328637" to="-668623628" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1254" depart="3011.76" from="668413489" to="-93289841#10" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1255" depart="3014.16" from="-34284002#0" to="1472074770" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1256" depart="3016.56" from="-626663602#1" to="34283976#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1257" depart="3018.96" from="-94328633" to="296905755#21" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1258" depart="3021.36" from="-959681946#1" to="626932716#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1259" depart="3023.76" from="-34283986#1" to="93827099" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1260" depart="3026.17" from="620642398#1" to="-626703007" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1261" depart="3028.57" from="-102243388#9" to="-98260311" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1262" depart="3030.97" from="-39819194#6" to="-93415275#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1263" depart="3033.37" from="94328778#1" to="-102243388#12" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1264" depart="3035.77" from="250700040" to="926093061" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1265" depart="3038.17" from="39819194#22" to="-249852473" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1266" depart="3040.58" from="-98259940" to="-626677744" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1267" depart="3042.98" from="-95910761#0" to="-146157870#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1268" depart="3045.38" from="98260307" to="620653049#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1269" depart="3047.78" from="-1463723515" to="94328779#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1270" depart="3050.18" from="916444534" to="1464262526" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1271" depart="3052.58" from="34617482#5" to="-95910727#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1272" depart="3054.99" from="97366500#0" to="-1472049211#13" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1273" depart="3057.39" from="-1463749799" to="-34283004#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1274" depart="3059.79" from="626716332" to="-1471144316#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1275" depart="3062.19" from="1315889489" to="124148750#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1276" depart="3064.59" from="95910745#0" to="-626677741" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1277" depart="3067.00" from="-614357151#2" to="-901447207#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1278" depart="3069.40" from="626671407#0" to="614353475#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1279" depart="3071.80" from="-620660303#0" to="-1471144316#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1280" depart="3074.20" from="1368997282#1" to="-363679482#28" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1281" depart="3076.60" from="-296905755#24" to="1355337862#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1282" depart="3079.00" from="-93289821#2" to="1471144314#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1283" depart="3081.41" from="95910756#0" to="-620756086" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1284" depart="3083.81" from="-626673226" to="-628206868#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1285" depart="3086.21" from="-1471706930" to="-363679482#37" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1286" depart="3088.61" from="34233965#2" to="894899726#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1287" depart="3091.01" from="34617468#0" to="-1379560693#10" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1288" depart="3093.41" from="628212175" to="-93289841#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1289" depart="3095.82" from="-1463699794" to="-626710632#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1290" depart="3098.22" from="-676719192#0" to="1463699796#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1291" depart="3100.62" from="34130899#24" to="-626932721" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1292" depart="3103.02" from="97366925#6" to="-132310521#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1293" depart="3105.42" from="-928287207#0" to="132061713#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1294" depart="3107.82" from="540546025" to="-626716327" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1295" depart="3110.23" from="-94328591" to="676744017#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1296" depart="3112.63" from="-1472107795" to="-124148666#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1297" depart="3115.03" from="626932719" to="97366925#5" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1298" depart="3117.43" from="-1472066136#1" to="894892932#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1299" depart="3119.83" from="-894781833" to="34283996" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1300" depart="3122.23" from="1472074765" to="240270212#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1301" depart="3124.64" from="-614357147#0" to="81459448#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1302" depart="3127.04" from="-124148744" to="-1464265846" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1303" depart="3129.44" from="931254121" to="1279660522" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1304" depart="3131.84" from="-1472049211#6" to="93827115" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1305" depart="3134.24" from="626932713#1" to="-93324066" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1306" depart="3136.64" from="-132061724#0" to="132310521#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1307" depart="3139.05" from="-29840348#4" to="207463555" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1308" depart="3141.45" from="626785535" to="-97366608#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1309" depart="3143.85" from="-299232170#2" to="-620772396#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1310" depart="3146.25" from="-34233961#1" to="-668622364#28" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1311" depart="3148.65" from="894898375" to="-1356842491#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1312" depart="3151.06" from="1468428910" to="-626709356#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1313" depart="3153.46" from="-625323516" to="-998911484" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1314" depart="3155.86" from="123170650#1" to="-1463723513" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1315" depart="3158.26" from="-620756108" to="-34283986#4" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1316" depart="3160.66" from="-34284001#0" to="93415265#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1317" depart="3163.06" from="-97366966" to="34283997" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1318" depart="3165.47" from="626673227" to="670406188#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1319" depart="3167.87" from="97366758" to="644106340#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1320" depart="3170.27" from="-95910734#0" to="94328528#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1321" depart="3172.67" from="-97366506#1" to="-97366506#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1322" depart="3175.07" from="-34130899#16" to="-925096396" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1323" depart="3177.47" from="-38192173#1" to="93686342#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1324" depart="3179.88" from="620772396#1" to="-1459352158" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1325" depart="3182.28" from="97366943#1" to="1469833408" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1326" depart="3184.68" from="620660879" to="998911484" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1327" depart="3187.08" from="97366498#0" to="-162342901" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1328" depart="3189.48" from="626710631#2" to="94328633" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1329" depart="3191.88" from="-1377032936" to="98409707#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1330" depart="3194.29" from="626654252" to="-93827112#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1331" depart="3196.69" from="628444934" to="925096397#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1332" depart="3199.09" from="-299232180" to="296905755#24" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1333" depart="3201.49" from="626677745" to="614353463#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1334" depart="3203.89" from="93324066" to="-132061721#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1335" depart="3206.29" from="34617482#4" to="95910764" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1336" depart="3208.70" from="1279660526#2" to="1472074769" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1337" depart="3211.10" from="-34233965#0" to="98259944" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1338" depart="3213.50" from="894887078" to="138533755#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1339" depart="3215.90" from="-626673664" to="138533748" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1340" depart="3218.30" from="-1463699790" to="-626669758#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1341" depart="3220.71" from="-38192173#0" to="1468722124" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1342" depart="3223.11" from="-102243388#11" to="94328635" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1343" depart="3225.51" from="-34617468#1" to="-34233963#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1344" depart="3227.91" from="668413488#0" to="-93289831#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1345" depart="3230.31" from="-124148744" to="256669025" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1346" depart="3232.71" from="93324076#2" to="626932724" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1347" depart="3235.12" from="668588592" to="93289841#10" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1348" depart="3237.52" from="95910733#0" to="-95910731#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1349" depart="3239.92" from="93827121#0" to="-97366608#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1350" depart="3242.32" from="-1464281882" to="-81459448#8" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1351" depart="3244.72" from="-1472074763" to="-363679482#37" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1352" depart="3247.12" from="94328584" to="668622364#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1353" depart="3249.53" from="95910733#1" to="363679482#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1354" depart="3251.93" from="-299232171" to="97366637" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1355" depart="3254.33" from="34283995#1" to="94328803#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1356" depart="3256.73" from="625321305#2" to="-625321307#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1357" depart="3259.13" from="1379560693#0" to="-459923314" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1358" depart="3261.53" from="-626671407#0" to="539803287#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1359" depart="3263.94" from="-1472049211#2" to="620919096#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1360" depart="3266.34" from="94328584" to="959681946#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1361" depart="3268.74" from="-901108500" to="98260283" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1362" depart="3271.14" from="95910756#1" to="-1326447010" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1363" depart="3273.54" from="1420673316" to="94328779#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1364" depart="3275.94" from="959681946#2" to="-620995885#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1365" depart="3278.35" from="1315888353" to="95910730" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1366" depart="3280.75" from="-1472107798" to="626656599" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1367" depart="3283.15" from="-459927076#1" to="97366925#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1368" depart="3285.55" from="-29840348#3" to="93415267" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1369" depart="3287.95" from="-1463692608" to="620642398#6" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1370" depart="3290.35" from="1472066136#15" to="93415268#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1371" depart="3292.76" from="-93686346" to="-628212175" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1372" depart="3295.16" from="-584071031" to="-1468469770" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1373" depart="3297.56" from="-614353470#1" to="-296905755#11" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1374" depart="3299.96" from="-102243388#13" to="-97366491#8" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1375" depart="3302.36" from="421919469" to="97366649" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1376" depart="3304.77" from="894901562" to="138533756#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1377" depart="3307.17" from="-894888262" to="1472046466" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1378" depart="3309.57" from="-1464486104" to="1379560693#5" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1379" depart="3311.97" from="676719204" to="363679482#38" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1380" depart="3314.37" from="34283003#0" to="-39813236#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1381" depart="3316.77" from="-1418259192" to="925096397#3" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1382" depart="3319.18" from="-625323516" to="-925096396" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1383" depart="3321.58" from="94328778#3" to="-1471144316#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1384" depart="3323.98" from="-298738992" to="-95910737#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1385" depart="3326.38" from="39819194#8" to="1472046469" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1386" depart="3328.78" from="917597589#2" to="-1472066136#25" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1387" depart="3331.18" from="1383670162" to="34131205#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1388" depart="3333.59" from="-95910731#0" to="-132310521#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1389" depart="3335.99" from="93827124" to="-39819194#11" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1390" depart="3338.39" from="901127127" to="-363679482#34" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1391" depart="3340.79" from="-1464281882" to="-620730434" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1392" depart="3343.19" from="-34283003#1" to="611585005" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1393" depart="3345.59" from="38607207#2" to="620995885#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1394" depart="3348.00" from="-616819258#1" to="-668622364#8" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1395" depart="3350.40" from="-459923314" to="-138533756#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1396" depart="3352.80" from="132061716#0" to="901560396" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1397" depart="3355.20" from="-240270212#0" to="-94328556#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1398" depart="3357.60" from="-93324097" to="-676744019" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1399" depart="3360.00" from="296905755#20" to="299232170#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1400" depart="3362.41" from="-34284001#1" to="-132061713#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1401" depart="3364.81" from="-299232170#1" to="-676726424" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1402" depart="3367.21" from="-626673226" to="-97366659#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1403" depart="3369.61" from="-95910745#1" to="39813240#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1404" depart="3372.01" from="-1463699794" to="1471773929" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1405" depart="3374.42" from="-34130992#0" to="93415268#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1406" depart="3376.82" from="-818287421" to="1279660530" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1407" depart="3379.22" from="-39819194#10" to="-628444934" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1408" depart="3381.62" from="-138533725#1" to="626681956#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1409" depart="3384.02" from="299232170#0" to="-1472049211#19" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1410" depart="3386.42" from="-668622364#0" to="1471706928" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1411" depart="3388.83" from="97366491#0" to="296905755#13" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1412" depart="3391.23" from="626714789#1" to="102243388#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1413" depart="3393.63" from="-98260282#1" to="93324068#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1414" depart="3396.03" from="-94328802" to="93415261#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1415" depart="3398.43" from="931254463" to="620660306#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1416" depart="3400.83" from="-97366506#0" to="93827099" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1417" depart="3403.24" from="626669758#3" to="459923314" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1418" depart="3405.64" from="614357143#1" to="-459923308#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1419" depart="3408.04" from="97366664#1" to="97366684#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1420" depart="3410.44" from="626679912" to="-34130899#28" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1421" depart="3412.84" from="-93324077" to="98259944" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1422" depart="3415.24" from="-93415263" to="98409707#7" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1423" depart="3417.65" from="1471144316#9" to="901091255" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1424" depart="3420.05" from="-614357142" to="94328513#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1425" depart="3422.45" from="93324068#0" to="-1468428910" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1426" depart="3424.85" from="-897983093" to="-97366659#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1427" depart="3427.25" from="-626806698#1" to="-668622364#13" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1428" depart="3429.65" from="-94328526#1" to="93324086" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1429" depart="3432.06" from="625321298" to="34283976#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1430" depart="3434.46" from="-97366756#0" to="1160115010" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1431" depart="3436.86" from="137635823#0" to="626710632#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1432" depart="3439.26" from="93827107#2" to="94328793#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1433" depart="3441.66" from="-620772396#0" to="1471144313" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1434" depart="3444.06" from="-668622364#0" to="-98409707#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1435" depart="3446.47" from="-894901109" to="138533735#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1436" depart="3448.87" from="1459352158" to="-1369522548" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1437" depart="3451.27" from="-620660882#1" to="-34617479#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1438" depart="3453.67" from="1457062155#0" to="590020663" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1439" depart="3456.07" from="-626932716#2" to="-626677743" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1440" depart="3458.48" from="539803286#1" to="94328778#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1441" depart="3460.88" from="916444533" to="-1279660505" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1442" depart="3463.28" from="626710632#1" to="-865555395#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1443" depart="3465.68" from="-620756120#0" to="138533752" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1444" depart="3468.08" from="676744020#1" to="-34283976#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1445" depart="3470.48" from="97366498#1" to="1279660521" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1446" depart="3472.89" from="626835610" to="-644106340#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1447" depart="3475.29" from="-93289844#3" to="363679482#14" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1448" depart="3477.69" from="-34233964#1" to="-620756150" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1449" depart="3480.09" from="626803607#1" to="625326390" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1450" depart="3482.49" from="616819258#2" to="93324068#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1451" depart="3484.89" from="626785533#1" to="1463723516#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1452" depart="3487.30" from="-258436924" to="-901033431" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1453" depart="3489.70" from="-97366518#1" to="-34283980" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1454" depart="3492.10" from="668622364#25" to="93324118#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1455" depart="3494.50" from="627966745#0" to="901127129" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1456" depart="3496.90" from="-584071031" to="132061720" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1457" depart="3499.30" from="93324089" to="614359002#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1458" depart="3501.71" from="-620660877" to="894892932#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1459" depart="3504.11" from="-97366513" to="34617479#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1460" depart="3506.51" from="-1472046472" to="-132310516" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1461" depart="3508.91" from="-894797646" to="296905755#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1462" depart="3511.31" from="-32744073" to="93324076#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1463" depart="3513.71" from="137631288" to="-93686338#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1464" depart="3516.12" from="-296905755#21" to="93686340" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1465" depart="3518.52" from="542712208" to="539803287#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1466" depart="3520.92" from="-620756186#0" to="-97366497" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1467" depart="3523.32" from="-296905755#19" to="1474249822#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1468" depart="3525.72" from="95910756#0" to="93289835" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1469" depart="3528.13" from="1472760778" to="459923314" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1470" depart="3530.53" from="-620642402#4" to="-98260307" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1471" depart="3532.93" from="93289842" to="363679482#20" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1472" depart="3535.33" from="1418584188" to="-123170650#0" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1473" depart="3537.73" from="-608876679#1" to="676744019" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1474" depart="3540.13" from="-626669758#1" to="97366608#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1475" depart="3542.54" from="1472066136#7" to="1172018765" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1476" depart="3544.94" from="-590020673#1" to="1355337864" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1477" depart="3547.34" from="34130899#24" to="894894604" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1478" depart="3549.74" from="-903379107" to="-220091423" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1479" depart="3552.14" from="-97366608#3" to="39813241" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1480" depart="3554.54" from="668393949" to="-95910733#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1481" depart="3556.95" from="1472760778" to="34130899#24" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1482" depart="3559.35" from="-625323529" to="-296905755#11" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1483" depart="3561.75" from="-138533735#1" to="98259944" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1484" depart="3564.15" from="1472066136#20" to="93289841#3" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1485" depart="3566.55" from="-614357151#2" to="620642402#4" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1486" depart="3568.95" from="901549956" to="-81459448#10" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1487" depart="3571.36" from="-233831601" to="626806692" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1488" depart="3573.76" from="925096397#1" to="676744020#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1489" depart="3576.16" from="626677736" to="299232170#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1490" depart="3578.56" from="296905755#14" to="496293963#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1491" depart="3580.96" from="98260311" to="-626932716#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1492" depart="3583.36" from="-93324068#0" to="-97366506#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1493" depart="3585.77" from="-1315888363" to="620642398#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1494" depart="3588.17" from="132061716#1" to="-614353467#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1495" depart="3590.57" from="39819194#18" to="-625321297" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1496" depart="3592.97" from="-98260279" to="668413493" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1497" depart="3595.37" from="93289836#1" to="39819194#8" departLane="best" type="bike_bicycle"/>
+    <trip id="bike1498" depart="3597.77" from="-97366523#2" to="925096397#2" departLane="best" type="bike_bicycle"/>
+</routes>

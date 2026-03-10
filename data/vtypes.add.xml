@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  High-fidelity vehicle types for Banilad-Talamban corridor microsimulation, Cebu.
+  Calibrated for dense, data-scarce urban Philippine traffic.
+-->
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+
+    <!-- ========== MOTORCYCLES ========== -->
+    <!-- High agility, small footprint, lane-splitting/filtering. latAlignment + sublane model enabled in sumocfg -->
+    <vType id="motorcycle" vClass="motorcycle" length="2.0" width="0.8"
+        accel="4.5" decel="7.5" sigma="0.65"
+        latAlignment="right" minGapLat="0.35" maxSpeedLat="1.5"
+        lcSublane="1.2" lcPushy="0.3"
+        guiShape="motorcycle" color="1,0.2,0.2"/>
+
+    <!-- ========== PUVs - PUBLIC UTILITY VEHICLES ========== -->
+    <!-- Traditional Jeepney: iconic yellow, older engines, lower acceleration -->
+    <vType id="jeepney" vClass="bus" length="7.0" width="2.2"
+        accel="0.85" decel="3.5" sigma="0.55"
+        maxSpeed="13.89" personCapacity="16"
+        guiShape="bus" color="1,0.9,0"/>
+
+    <!-- Modern Jeepney: air-con, mini-bus style, higher capacity -->
+    <vType id="modern_jeepney" vClass="bus" length="8.5" width="2.2"
+        accel="1.2" decel="4.0" sigma="0.5"
+        maxSpeed="13.89" personCapacity="25"
+        guiShape="bus/flexible" color="0,0.9,0.95"/>
+
+    <!-- Multicab: small PUV, highly agile -->
+    <vType id="multicab" vClass="bus" length="4.5" width="1.8"
+        accel="1.9" decel="4.5" sigma="0.55"
+        maxSpeed="13.89" personCapacity="10"
+        guiShape="passenger/van" color="1,0.5,0"/>
+
+    <!-- ========== PRIVATE VEHICLES ========== -->
+    <vType id="sedan" vClass="passenger" length="4.8" width="1.8"
+        accel="2.6" decel="4.5" sigma="0.5"
+        guiShape="passenger/sedan" color="1,1,1"/>
+
+    <vType id="suv" vClass="passenger" length="5.2" width="1.9"
+        accel="2.4" decel="4.5" sigma="0.5"
+        guiShape="passenger/wagon" color="0.95,0.95,0.95"/>
+
+    <vType id="van" vClass="passenger" length="5.5" width="1.9"
+        accel="2.2" decel="4.5" sigma="0.5"
+        personCapacity="8"
+        guiShape="passenger/van" color="1,1,1"/>
+
+    <!-- ========== TAXIS ========== -->
+    <vType id="taxi" vClass="taxi" length="4.8" width="1.8"
+        accel="2.6" decel="4.5" sigma="0.5"
+        guiShape="taxi" color="1,0.9,0.2"/>
+
+    <!-- ========== BICYCLES ========== -->
+    <vType id="bicycle" vClass="bicycle" length="1.6" width="0.55"
+        accel="1.2" decel="3.0" sigma="0.6"
+        maxSpeed="5.56" personCapacity="1"
+        guiShape="bicycle" color="0.2,0.6,0.2"/>
+
+</additional>
